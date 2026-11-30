@@ -23,6 +23,7 @@ import { today } from '@/lib/day';
 import { DeckContext } from '@/contexts/DeckContext';
 import ConjugationDrill from '@/components/ConjugationDrill';
 import PrepositionDrill from '@/components/PrepositionDrill';
+import VerbMoodDrill from '@/components/VerbMoodDrill';
 import NumbersDrill from '@/components/NumbersDrill';
 import TranslationPractice from '@/components/TranslationPractice';
 import { DailyChallengePrompt } from '@/components/DailyChallenge';
@@ -1094,6 +1095,10 @@ const Index = () => {
 
         {view === 'prepositionDrill' && (
           <PrepositionDrill cards={studyCards} onBack={() => setView('learnHub')} />
+        )}
+
+        {view === 'moodDrill' && (
+          <VerbMoodDrill onBack={() => setView('learnHub')} />
         )}
 
         {view === 'numbersDrill' && (
