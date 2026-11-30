@@ -1,0 +1,386 @@
+{
+  "day": "2026-11-30",
+  "format": "See supabase/answer-keys/README.md.",
+  "sentences": [
+    {
+      "position": 1,
+      "english": "I wonder whether the shop on the left still sells that cheap blue silk that my grandmother used to love.",
+      "grammar_focus": "يا تُرى + هَلْ for \"I wonder whether\", ما زالَ + present with a masculine subject (ما زالَ المَحَلُّ … يَبيعُ), a relative clause on a definite noun with الَّذي and a returning pronoun (الَّذي كانَتْ جَدَّتي تُحِبُّهُ), and two definite adjectives after a demonstrative (ذلِكَ الحَريرَ الأَزْرَقَ الرَّخيصَ)",
+      "target_words": [
+        "يا ترى",
+        "يسار",
+        "حرير",
+        "أزرق"
+      ],
+      "model_answer": "يا تُرى، هَلْ ما زالَ المَحَلُّ الَّذي عَلى اليَسارِ يَبيعُ ذلِكَ الحَريرَ الأَزْرَقَ الرَّخيصَ الَّذي كانَتْ جَدَّتي تُحِبُّهُ؟",
+      "reference_translations": [
+        "يا ترى هل ما زال المحل الذي على اليسار يبيع ذلك الحرير الأزرق الرخيص الذي كانت جدتي تحبه",
+        "يا ترى هل المحل الذي على اليسار ما زال يبيع الحرير الأزرق الرخيص الذي كانت تحبه جدتي",
+        "يا ترى هل لا يزال المحل الذي على اليسار يبيع ذلك الحرير الرخيص الأزرق الذي أحبته جدتي",
+        "يا ترى هل ما زال المحل على اليسار يبيع ذلك الحرير الأزرق الرخيص الذي كانت جدتي تحبه كثيرا"
+      ],
+      "chunks": [
+        {
+          "en": "I wonder whether the shop on the left still sells",
+          "accept": [
+            "يا ترى هل ما زال المحل الذي على اليسار يبيع",
+            "يا ترى هل المحل الذي على اليسار ما زال يبيع",
+            "يا ترى هل لا يزال المحل الذي على اليسار يبيع",
+            "يا ترى هل ما زال المحل على اليسار يبيع",
+            "يا ترى هل المحل على اليسار ما زال يبيع",
+            "يا ترى هل ما زال الدكان الذي على اليسار يبيع"
+          ],
+          "mistakes": [
+            {
+              "text": "المحل التي",
+              "rule": "محل is masculine: الذي",
+              "note": "محلّ is masculine: المحلُّ الذي."
+            },
+            {
+              "text": "ما زالت المحل",
+              "rule": "محل is masculine: ما زال",
+              "note": "The verb agrees with المحل: ما زالَ."
+            },
+            {
+              "text": "على اليمين",
+              "rule": "Left: اليسار (اليمين is right)",
+              "note": "\"On the left\": على اليسارِ."
+            },
+            {
+              "text": "على يسار",
+              "rule": "\"On the left\": على اليسار",
+              "note": "With ال: على اليسارِ."
+            }
+          ]
+        },
+        {
+          "en": "that cheap blue silk",
+          "accept": [
+            "ذلك الحرير الأزرق الرخيص",
+            "ذلك الحرير الرخيص الأزرق",
+            "الحرير الأزرق الرخيص",
+            "الحرير الرخيص الأزرق"
+          ],
+          "mistakes": [
+            {
+              "text": "الزرقاء",
+              "rule": "حرير is masculine: الأزرق",
+              "note": "حرير is masculine: الحريرَ الأزرقَ (زرقاء is the feminine)."
+            },
+            {
+              "text": "أزرق",
+              "rule": "A definite adjective: الأزرق",
+              "note": "الحرير is definite, so: الأزرقَ."
+            },
+            {
+              "text": "رخيص",
+              "rule": "A definite adjective: الرخيص",
+              "note": "الحرير is definite, so: الرخيصَ."
+            },
+            {
+              "text": "تلك الحرير",
+              "rule": "حرير is masculine: ذلك",
+              "note": "حرير is masculine: ذلك الحريرَ."
+            }
+          ]
+        },
+        {
+          "en": "that my grandmother used to love",
+          "accept": [
+            "الذي كانت جدتي تحبه",
+            "الذي كانت تحبه جدتي",
+            "الذي أحبته جدتي",
+            "الذي كانت جدتي تحبه كثيرا"
+          ],
+          "mistakes": [
+            {
+              "text": "التي كانت جدتي",
+              "rule": "حرير is masculine: الذي",
+              "note": "The relative agrees with الحرير: الذي."
+            },
+            {
+              "text": "جدتي تحب",
+              "rule": "Return the pronoun: تحبه",
+              "note": "The clause needs a pronoun for the silk: تحبُّه."
+            },
+            {
+              "text": "كان جدتي",
+              "rule": "جدة is feminine: كانت",
+              "note": "كان agrees with جدتي: كانتْ."
+            },
+            {
+              "text": "تحبها",
+              "rule": "The silk is masculine: تحبه",
+              "note": "حرير is masculine: تحبُّه."
+            },
+            {
+              "text": "يحبه",
+              "rule": "My grandmother: تحبه",
+              "note": "The verb agrees with جدتي: تُحبُّه."
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "يا تُرى هل … for \"I wonder whether\"",
+        "ما زالَ المحلُّ يبيعُ: masculine",
+        "ذلك الحريرَ الأزرقَ الرخيصَ: masculine, both adjectives with ال",
+        "الذي كانت جدتي تحبُّه: keep the pronoun"
+      ]
+    },
+    {
+      "position": 2,
+      "english": "My brother drew a big painting in light colors and hung it on the right wall, but I prefer dark colors.",
+      "grammar_focus": "an indefinite feminine object and adjective (لَوْحَةً كَبيرَةً), a feminine singular adjective for a non-human plural (بِأَلْوانٍ فاتِحَةٍ، الأَلْوانَ الغامِقَةَ), عَلَّقَ with a feminine object pronoun (عَلَّقَها), the masculine أَيْمَن for a masculine noun (الحائِطِ الأَيْمَنِ; يُمْنى is the feminine), and لكِنَّني with an attached pronoun",
+      "target_words": [
+        "لوحة",
+        "فاتح",
+        "يمين",
+        "غامق"
+      ],
+      "model_answer": "رَسَمَ أَخي لَوْحَةً كَبيرَةً بِأَلْوانٍ فاتِحَةٍ وَعَلَّقَها عَلى الحائِطِ الأَيْمَنِ، لكِنَّني أُفَضِّلُ الأَلْوانَ الغامِقَةَ.",
+      "reference_translations": [
+        "رسم أخي لوحة كبيرة بألوان فاتحة وعلقها على الحائط الأيمن لكنني أفضل الألوان الغامقة",
+        "أخي رسم لوحة كبيرة بالألوان الفاتحة وعلقها على الجدار الأيمن لكني أفضل الألوان الغامقة",
+        "رسم أخي لوحة كبيرة بألوان فاتحة وعلقها على الحائط الذي على اليمين أما أنا فأفضل الألوان الغامقة",
+        "رسم أخي لوحة كبيرة بالألوان الفاتحة وعلقها على الحائط على اليمين ولكنني أفضل الألوان الغامقة"
+      ],
+      "chunks": [
+        {
+          "en": "My brother drew a big painting in light colors",
+          "accept": [
+            "رسم أخي لوحة كبيرة بألوان فاتحة",
+            "رسم أخي لوحة كبيرة بالألوان الفاتحة",
+            "أخي رسم لوحة كبيرة بألوان فاتحة",
+            "أخي رسم لوحة كبيرة بالألوان الفاتحة"
+          ],
+          "mistakes": [
+            {
+              "text": "لوحة كبير",
+              "rule": "لوحة is feminine: كبيرة",
+              "note": "لوحة is feminine: لوحةً كبيرةً."
+            },
+            {
+              "text": "بألوان فاتح",
+              "rule": "A non-human plural: feminine singular فاتحة",
+              "note": "ألوان takes a feminine singular adjective: بألوانٍ فاتحةٍ."
+            },
+            {
+              "text": "فاتحين",
+              "rule": "A non-human plural: feminine singular فاتحة",
+              "note": "Colours are not people: فاتحةٍ."
+            },
+            {
+              "text": "رسمت أخي",
+              "rule": "My brother: رسم",
+              "note": "The verb agrees with أخي: رسمَ."
+            },
+            {
+              "text": "بالألوان فاتحة",
+              "rule": "A definite adjective: بالألوان الفاتحة",
+              "note": "Both take ال: بالألوانِ الفاتحةِ."
+            }
+          ]
+        },
+        {
+          "en": "and hung it on the right wall",
+          "accept": [
+            "وعلقها على الحائط الأيمن",
+            "وعلقها على الجدار الأيمن",
+            "وعلقها على الحائط على اليمين",
+            "وعلقها على الحائط الذي على اليمين"
+          ],
+          "mistakes": [
+            {
+              "text": "وعلقه",
+              "rule": "The painting is feminine: علقها",
+              "note": "لوحة is feminine: علّقَها."
+            },
+            {
+              "text": "الحائط اليمين",
+              "rule": "\"The right wall\": الحائط الأيمن",
+              "note": "As an adjective, \"right\" is الأيمن: الحائطِ الأيمنِ."
+            },
+            {
+              "text": "اليمنى",
+              "rule": "حائط is masculine: الأيمن",
+              "note": "يُمنى is the feminine; for حائط: الأيمنِ."
+            },
+            {
+              "text": "وعلقتها",
+              "rule": "He hung it: علقها",
+              "note": "Your brother hung it: علّقَها."
+            }
+          ]
+        },
+        {
+          "en": "but I prefer dark colors",
+          "accept": [
+            "لكنني أفضل الألوان الغامقة",
+            "لكني أفضل الألوان الغامقة",
+            "ولكنني أفضل الألوان الغامقة",
+            "ولكني أفضل الألوان الغامقة",
+            "أما أنا فأفضل الألوان الغامقة",
+            "بينما أفضل أنا الألوان الغامقة"
+          ],
+          "mistakes": [
+            {
+              "text": "لكن أنا",
+              "rule": "Attach the pronoun: لكنني",
+              "note": "لكنّ takes an attached pronoun: لكنّني."
+            },
+            {
+              "text": "الألوان الغامق",
+              "rule": "A non-human plural: feminine singular الغامقة",
+              "note": "Colours take a feminine singular adjective: الألوانَ الغامقةَ."
+            },
+            {
+              "text": "يفضل",
+              "rule": "I prefer: أفضل",
+              "note": "\"I prefer\": أُفضّلُ."
+            },
+            {
+              "text": "ألوان غامقة",
+              "rule": "Colours in general: الألوان الغامقة",
+              "note": "A general preference takes ال: الألوانَ الغامقةَ.",
+              "status": "alternative"
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "لوحةً كبيرةً بألوانٍ فاتحةٍ: feminine adjectives",
+        "علّقَها: the painting is feminine",
+        "الحائطِ الأيمنِ (يُمنى is the feminine)",
+        "لكنّني أُفضّلُ الألوانَ الغامقةَ"
+      ]
+    },
+    {
+      "position": 3,
+      "english": "We sold the old furniture before we moved, because the repairs would have cost us more than its price.",
+      "grammar_focus": "a hollow verb that shortens before ـنا (بِعْنا, not بيعنا; باعَنا is \"he sold us\"), a feminine singular adjective for a non-human plural (المَفْروشاتِ القَديمَةَ), قَبْلَ أَنْ + subjunctive, and كانَتْ + سَـ for \"would have\" with a feminine verb for التَّصْليحات (كانَتْ سَتُكَلِّفُنا أَكْثَرَ مِنْ سِعْرِها)",
+      "target_words": [
+        "باع",
+        "مفروشات",
+        "تصليحات",
+        "سعر"
+      ],
+      "model_answer": "بِعْنا المَفْروشاتِ القَديمَةَ قَبْلَ أَنْ نَنْتَقِلَ، لِأَنَّ التَّصْليحاتِ كانَتْ سَتُكَلِّفُنا أَكْثَرَ مِنْ سِعْرِها.",
+      "reference_translations": [
+        "بعنا المفروشات القديمة قبل أن ننتقل لأن التصليحات كانت ستكلفنا أكثر من سعرها",
+        "بعنا الأثاث القديم قبل انتقالنا لأن الإصلاحات كانت ستكلفنا أكثر من ثمنه",
+        "نحن بعنا المفروشات القديمة قبل أن نرحل لأن التصليحات ستكلفنا أكثر من ثمنها",
+        "بعنا كل المفروشات القديمة قبل الانتقال لأن الإصلاحات كانت ستكلفنا أكثر من سعرها"
+      ],
+      "chunks": [
+        {
+          "en": "We sold the old furniture",
+          "accept": [
+            "بعنا المفروشات القديمة",
+            "بعنا الأثاث القديم",
+            "نحن بعنا المفروشات القديمة",
+            "بعنا كل المفروشات القديمة"
+          ],
+          "mistakes": [
+            {
+              "text": "بيعنا",
+              "rule": "A hollow verb shortens before ـنا: بعنا",
+              "note": "باع → بِعْنا: the long vowel drops before ـنا."
+            },
+            {
+              "text": "باعنا",
+              "rule": "\"We sold\": بعنا (باعنا is \"he sold us\")",
+              "note": "باعَنا means \"he sold us\"; \"we sold\" is بِعْنا."
+            },
+            {
+              "text": "المفروشات القديم",
+              "rule": "A non-human plural: feminine singular القديمة",
+              "note": "مفروشات takes a feminine singular adjective: المفروشاتِ القديمةَ."
+            },
+            {
+              "text": "الأثاث القديمة",
+              "rule": "أثاث is masculine: القديم",
+              "note": "أثاث is masculine singular: الأثاثَ القديمَ."
+            }
+          ]
+        },
+        {
+          "en": "before we moved",
+          "accept": [
+            "قبل أن ننتقل",
+            "قبل انتقالنا",
+            "قبل أن نرحل",
+            "قبل الانتقال"
+          ],
+          "mistakes": [
+            {
+              "text": "قبل أن انتقلنا",
+              "rule": "After قبل أن use the subjunctive: قبل أن ننتقل",
+              "note": "قبل أنْ + subjunctive, even for the past: قبل أنْ ننتقلَ."
+            },
+            {
+              "text": "قبل ننتقل",
+              "rule": "Needs أن: قبل أن ننتقل",
+              "note": "Before a verb, قبل needs أنْ: قبل أنْ ننتقلَ."
+            },
+            {
+              "text": "قبل ما",
+              "rule": "MSA: قبل أن",
+              "note": "قبل ما is dialect; in MSA: قبل أنْ."
+            }
+          ]
+        },
+        {
+          "en": "because the repairs would have cost us more than its price",
+          "accept": [
+            "لأن التصليحات كانت ستكلفنا أكثر من سعرها",
+            "لأن التصليحات كانت ستكلفنا أكثر من ثمنها",
+            "لأن التصليحات ستكلفنا أكثر من سعرها",
+            "لأن التصليحات ستكلفنا أكثر من ثمنها",
+            "لأن الإصلاحات كانت ستكلفنا أكثر من سعرها",
+            "لأن الإصلاحات كانت ستكلفنا أكثر من ثمنها",
+            "لأن الإصلاحات ستكلفنا أكثر من سعرها",
+            "لأن الإصلاحات ستكلفنا أكثر من ثمنها",
+            "لأن التصليحات كانت ستكلفنا أكثر من سعره",
+            "لأن التصليحات كانت ستكلفنا أكثر من ثمنه",
+            "لأن الإصلاحات كانت ستكلفنا أكثر من سعره",
+            "لأن الإصلاحات كانت ستكلفنا أكثر من ثمنه"
+          ],
+          "mistakes": [
+            {
+              "text": "كان ستكلفنا",
+              "rule": "Repairs (a non-human plural): كانت",
+              "note": "التصليحات takes a feminine verb: كانتْ ستُكلّفُنا."
+            },
+            {
+              "text": "سيكلفنا",
+              "rule": "Repairs (a non-human plural): ستكلفنا",
+              "note": "The verb agrees with التصليحات: ستُكلّفُنا."
+            },
+            {
+              "text": "أكثر سعرها",
+              "rule": "Needs من: أكثر من سعرها",
+              "note": "\"More than\": أكثرَ مِن سعرِها."
+            },
+            {
+              "text": "لأن كانت",
+              "rule": "لأنّ needs a noun: لأن التصليحات كانت",
+              "note": "لأنّ is followed by its subject: لأنّ التصليحاتِ كانتْ."
+            },
+            {
+              "text": "التصليحات كانوا",
+              "rule": "A non-human plural: كانت",
+              "note": "Not كانوا (for people): التصليحاتُ كانتْ."
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "بِعْنا: a hollow verb shortens before ـنا",
+        "المفروشاتِ القديمةَ: feminine singular for a non-human plural",
+        "قبل أنْ ننتقلَ: subjunctive",
+        "كانتْ ستُكلّفُنا: \"would have cost us\""
+      ]
+    }
+  ]
+}
