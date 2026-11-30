@@ -31,6 +31,7 @@ const CLASS_LABEL: Record<string, string> = {
 const GROUP_LABEL: Record<string, string> = {
   singular: 'Singular',
   plural: 'Plural',
+  dual: 'Dual',
 };
 
 function shuffle<T>(arr: T[]): T[] {

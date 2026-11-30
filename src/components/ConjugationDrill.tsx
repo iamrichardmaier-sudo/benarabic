@@ -490,7 +490,7 @@ const ConjugationDrill = ({ cards, onBack, decks = null }: ConjugationDrillProps
             Drill Full Verb Chart
           </button>
           <p className="text-xs text-muted-foreground text-center">
-            The whole table — masdar, then all thirteen persons in past and present.
+            The whole table — masdar, then all thirteen persons in past and present, duals last.
             {chartableCount < selectedCount &&
               ` ${selectedCount - chartableCount} of the selected verbs can't be charted from their principal parts.`}
           </p>

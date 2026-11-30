@@ -1,13 +1,14 @@
 import { conjugate, PEOPLE, type Conjugation } from './conjugation';
 
 /**
- * The persons the chart drills: the dual is left out.
- *
- * conjugate() still derives it — it belongs in a reference chart — but it is
- * vanishingly rare outside formal writing, and six of the twenty-seven blanks
- * is a lot of typing to spend on forms that hardly ever come up.
+ * The persons the chart drills: all thirteen, with the three duals (أنتما،
+ * هما m.، هما f.) last, as the Conjugate tables show them. The learner's
+ * exams ask for the dual, so it is drilled like the rest.
  */
-export const CHART_PEOPLE = PEOPLE.filter((person) => person.number !== 'dual');
+export const CHART_PEOPLE = [
+  ...PEOPLE.filter((person) => person.number !== 'dual'),
+  ...PEOPLE.filter((person) => person.number === 'dual'),
+];
 
 /** The pieces of a tagged card the full chart is built from. */
 export interface ChartVerb {

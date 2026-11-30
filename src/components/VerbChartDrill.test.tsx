@@ -65,14 +65,15 @@ describe('VerbChartDrill', () => {
     }
   });
 
-  it('leaves the dual out', () => {
+  it('drills the dual too, after the singular and plural', () => {
     draw();
-    expect(CHART_PEOPLE).toHaveLength(PEOPLE.length - 3);
+    expect(CHART_PEOPLE).toHaveLength(PEOPLE.length);
+    expect(CHART_PEOPLE.slice(-3).map((p) => p.id)).toEqual(['antuma', 'huma_m', 'huma_f']);
     for (const person of PEOPLE.filter((p) => p.number === 'dual')) {
-      expect(screen.queryByRole('textbox', { name: `${person.english} past` })).toBeNull();
-      expect(screen.queryByRole('textbox', { name: `${person.english} present` })).toBeNull();
+      expect(screen.getByRole('textbox', { name: `${person.english} past` })).toBeInTheDocument();
+      expect(screen.getByRole('textbox', { name: `${person.english} present` })).toBeInTheDocument();
     }
-    expect(screen.queryByText('Dual')).toBeNull();
+    expect(screen.getByText('Dual')).toBeInTheDocument();
   });
 
   it('grades each cell and shows the answer for the ones that are wrong', async () => {
@@ -85,7 +86,7 @@ describe('VerbChartDrill', () => {
     expect(cell('I past')).toHaveClass('border-success');
     expect(cell('she past')).toHaveClass('border-destructive');
     // The blanks left empty count against the chart, not as free passes.
-    expect(screen.getByText('1 / 21 correct on this chart')).toBeInTheDocument();
+    expect(screen.getByText('1 / 27 correct on this chart')).toBeInTheDocument();
     // And the real form is put on screen next to what was typed.
     expect(screen.getAllByText('كَتَبَتْ').length).toBeGreaterThan(0);
   });
@@ -144,7 +145,7 @@ describe('VerbChartDrill', () => {
     await user.click(screen.getByRole('button', { name: 'Check Chart' }));
     await user.click(screen.getByRole('button', { name: /Continue/ }));
     expect(screen.getByText('Charts complete!')).toBeInTheDocument();
-    expect(screen.getByText('1 / 21 cells correct (5%)')).toBeInTheDocument();
+    expect(screen.getByText('1 / 27 cells correct (4%)')).toBeInTheDocument();
   });
 
   it('says so rather than showing an empty table when nothing is chartable', () => {
