@@ -13,7 +13,7 @@ import type { Tab } from '@/components/BottomNav';
 export type View =
   | 'home' | 'learnHub' | 'library' | 'settings'
   | 'add' | 'review' | 'deck' | 'learnCards' | 'lookup'
-  | 'conjugationDrill' | 'prepositionDrill' | 'numbersDrill' | 'moodDrill' | 'translationPractice' | 'memorize' | 'listenCards' | 'rootExplorer' | 'formExplorer' | 'verbForms' | 'anki' | 'deckExport' | 'relearn' | 'deckReview'
+  | 'conjugationDrill' | 'prepositionDrill' | 'numbersDrill' | 'moodDrill' | 'participleDrill' | 'translationPractice' | 'memorize' | 'listenCards' | 'rootExplorer' | 'formExplorer' | 'verbForms' | 'anki' | 'deckExport' | 'relearn' | 'deckReview'
   | 'pdfToAudio' | 'dictionary' | 'cloze' | 'earTraining' | 'stats'
   | 'learnDecks' | 'deckBuilder' | 'adminDecks' | 'importWords' | 'podcast' | 'feedback';
 
@@ -42,6 +42,7 @@ const PATHS: Record<Exclude<View, 'library' | 'podcast' | 'dictionary'>, string>
   prepositionDrill: '/learn/prepositions',
   numbersDrill: '/learn/numbers',
   moodDrill: '/learn/verb-endings',
+  participleDrill: '/learn/participles',
   translationPractice: '/learn/translate',
   memorize: '/learn/memorize',
   listenCards: '/learn/listen',

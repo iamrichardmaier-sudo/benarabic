@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import {
   GraduationCap, BookOpen, RefreshCw, CalendarClock, List, BookA,
-  Sparkles, Link2, PenLine, Brain, Headphones, Hash, LibraryBig, Network, Shapes, Boxes, Languages, TextCursorInput, Ear, TrendingUp, type LucideIcon,
+  Sparkles, Link2, PenLine, UserCheck, Brain, Headphones, Hash, LibraryBig, Network, Shapes, Boxes, Languages, TextCursorInput, Ear, TrendingUp, type LucideIcon,
 } from 'lucide-react';
 import PodcastShelf from '@/components/podcasts/PodcastShelf';
 import CardMixPicker from '@/components/CardMixPicker';
@@ -11,7 +11,7 @@ import type { Podcast } from '@/lib/podcasts';
 
 export type LearnDestination =
   | 'learn' | 'review' | 'relearn' | 'deckReview' | 'deck' | 'lookup' | 'learnDecks'
-  | 'conjugationDrill' | 'prepositionDrill' | 'numbersDrill' | 'moodDrill' | 'translationPractice'
+  | 'conjugationDrill' | 'prepositionDrill' | 'numbersDrill' | 'moodDrill' | 'participleDrill' | 'translationPractice'
   | 'memorize' | 'listenCards' | 'rootExplorer' | 'formExplorer' | 'verbForms' | 'dictionary'
   | 'cloze' | 'earTraining' | 'stats';
 
@@ -96,6 +96,7 @@ const LearnHub = ({
         { id: 'verbForms', label: 'Verb forms', icon: Shapes, hint: 'Identify the ten forms and tell their meanings apart' },
         { id: 'conjugationDrill', label: 'Conjugations', icon: Sparkles, hint: "A verb's past, present and verbal noun" },
         { id: 'moodDrill', label: 'Verb endings', icon: PenLine, hint: 'مرفوع، منصوب، مجزوم — when the ن drops' },
+        { id: 'participleDrill', label: 'Participles', icon: UserCheck, hint: 'Form, active & passive participle, and meaning' },
         { id: 'prepositionDrill', label: 'Prepositions', icon: Link2, hint: 'Verbs that always pair with one preposition' },
         { id: 'numbersDrill', label: 'Numbers & plurals', icon: Hash, hint: 'Counting, as the noun’s gender changes it' },
       ],
