@@ -24,6 +24,7 @@ import { DeckContext } from '@/contexts/DeckContext';
 import ConjugationDrill from '@/components/ConjugationDrill';
 import PrepositionDrill from '@/components/PrepositionDrill';
 import VerbMoodDrill from '@/components/VerbMoodDrill';
+import ParticipleDrill from '@/components/ParticipleDrill';
 import NumbersDrill from '@/components/NumbersDrill';
 import TranslationPractice from '@/components/TranslationPractice';
 import { DailyChallengePrompt } from '@/components/DailyChallenge';
@@ -274,7 +275,7 @@ const Index = () => {
   const { admin: isDeckAdmin } = useDeckLibrary();
   // The learner's decks and their words: for the Relearn picker and for
   // narrowing the conjugation drill to particular decks.
-  const relearnDecks = useRelearnDecks(showRelearnModal || view === 'conjugationDrill');
+  const relearnDecks = useRelearnDecks(showRelearnModal || view === 'conjugationDrill' || view === 'participleDrill');
   const backfillRan = useRef(false);
   const podcastLinkRan = useRef(false);
   const [podcastRegister, setPodcastRegister] = useState<Register | null>(null);
@@ -1095,6 +1096,10 @@ const Index = () => {
 
         {view === 'prepositionDrill' && (
           <PrepositionDrill cards={studyCards} onBack={() => setView('learnHub')} />
+        )}
+
+        {view === 'participleDrill' && (
+          <ParticipleDrill cards={studyCards} decks={relearnDecks.decks} onBack={() => setView('learnHub')} />
         )}
 
         {view === 'moodDrill' && (
