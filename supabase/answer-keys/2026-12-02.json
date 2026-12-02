@@ -1,0 +1,408 @@
+{
+  "day": "2026-12-02",
+  "format": "See supabase/answer-keys/README.md.",
+  "sentences": [
+    {
+      "position": 1,
+      "english": "Since the new manager changed the arrangement of the department, none of the employees has been able to find his files.",
+      "grammar_focus": "مُنْذُ أَنْ + past with غَيَّرَ (Form II, change something) before its subject and a definite adjective (المُديرُ الجَديدُ), an idafa with ال on the second noun (تَرْتيبَ القِسْمِ), لَمْ + the jussive of a hollow verb (لَمْ يَسْتَطِعْ), and أَيٌّ مِنَ + a genitive plural, which takes a singular verb and pronoun (أَنْ يَجِدَ مَلَفّاتِهِ)",
+      "target_words": [
+        "قسم",
+        "ترتيب",
+        "ملف"
+      ],
+      "model_answer": "مُنْذُ أَنْ غَيَّرَ المُديرُ الجَديدُ تَرْتيبَ القِسْمِ، لَمْ يَسْتَطِعْ أَيٌّ مِنَ المُوَظَّفينَ أَنْ يَجِدَ مَلَفّاتِهِ.",
+      "reference_translations": [
+        "منذ أن غير المدير الجديد ترتيب القسم لم يستطع أي من الموظفين أن يجد ملفاته",
+        "منذ أن قام المدير الجديد بتغيير تنظيم القسم لم يتمكن أي من الموظفين من العثور على ملفاته",
+        "منذ أن غير المدير الجديد تنظيم القسم لم يستطع أحد من الموظفين إيجاد ملفاته",
+        "منذ أن غير المدير الجديد ترتيب القسم لم يتمكن أي موظف من إيجاد ملفاته"
+      ],
+      "chunks": [
+        {
+          "en": "Since the new manager changed the arrangement of the department",
+          "accept": [
+            "منذ أن غير المدير الجديد ترتيب القسم",
+            "منذ أن غير المدير الجديد تنظيم القسم",
+            "منذ أن قام المدير الجديد بتغيير ترتيب القسم",
+            "منذ أن قام المدير الجديد بتغيير تنظيم القسم"
+          ],
+          "mistakes": [
+            {
+              "text": "منذ أن يغير",
+              "rule": "It happened: غير",
+              "note": "Past: منذ أنْ غيّرَ."
+            },
+            {
+              "text": "المدير جديد",
+              "rule": "A definite adjective: المدير الجديد",
+              "note": "The adjective takes ال like its noun: المديرُ الجديدُ."
+            },
+            {
+              "text": "الترتيب القسم",
+              "rule": "The first noun of an idafa takes no ال: ترتيب القسم",
+              "note": "\"The arrangement of the department\": ترتيبَ القسمِ."
+            },
+            {
+              "text": "غيرت المدير",
+              "rule": "The manager (he): غير",
+              "note": "The verb agrees with المدير: غيّرَ."
+            },
+            {
+              "text": "تغير المدير",
+              "rule": "\"Changed something\" is غيّر (Form II), not تغيّر",
+              "note": "تغيّر means \"changed by itself\"; he changed it: غيّرَ."
+            }
+          ]
+        },
+        {
+          "en": "none of the employees has been able",
+          "accept": [
+            "لم يستطع أي من الموظفين",
+            "لم يتمكن أي من الموظفين من",
+            "لم يقدر أي من الموظفين على",
+            "لم يستطع أحد من الموظفين",
+            "لم يستطع أي موظف",
+            "لم يتمكن أي موظف من"
+          ],
+          "mistakes": [
+            {
+              "text": "يستطيعوا",
+              "rule": "\"None of\" is singular: لم يستطع أي",
+              "note": "أيٌّ من takes a singular verb: لم يستطعْ أيٌّ من الموظفين."
+            },
+            {
+              "text": "لم يستطيع",
+              "rule": "After لم a hollow verb shortens: لم يستطع",
+              "note": "لم + jussive drops the long ي: لم يستطعْ."
+            },
+            {
+              "text": "من الموظفون",
+              "rule": "After من: الموظفين (genitive)",
+              "note": "مِن makes the plural genitive: مِن الموظفين."
+            }
+          ]
+        },
+        {
+          "en": "to find his files",
+          "accept": [
+            "أن يجد ملفاته",
+            "إيجاد ملفاته",
+            "أن يعثر على ملفاته",
+            "العثور على ملفاته",
+            "أن يجد أوراقه"
+          ],
+          "mistakes": [
+            {
+              "text": "يجدوا",
+              "rule": "\"None\" is singular: أن يجد",
+              "note": "أيٌّ is singular: أنْ يجدَ."
+            },
+            {
+              "text": "أن وجد",
+              "rule": "After أن use the subjunctive: يجد",
+              "note": "أنْ + subjunctive: أنْ يجدَ."
+            },
+            {
+              "text": "يوجد",
+              "rule": "\"Find\" is يجد (وجد drops its و)",
+              "note": "يوجد is \"is found\"; \"to find\" is يجدُ."
+            },
+            {
+              "text": "ملفاتهم",
+              "rule": "أيّ is singular: ملفاته",
+              "note": "The pronoun agrees with أيٌّ (singular): ملفّاتِه.",
+              "status": "alternative"
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "غيّرَ المديرُ الجديدُ: Form II, he changed something",
+        "لم يستطعْ: a hollow verb shortens after لم",
+        "أيٌّ مِن الموظفين: singular verb and pronoun",
+        "أنْ يجدَ ملفّاتِه"
+      ]
+    },
+    {
+      "position": 2,
+      "english": "My grandmother's silver ring is prettier than all the gold rings in the shop, even though it is much cheaper.",
+      "grammar_focus": "an adjective after a whole idafa, describing its first noun (خاتَمُ جَدَّتي الفِضِّيُّ, not خاتم الفضي جدتي), the elative أَحْلى مِنْ, a feminine singular adjective for a non-human broken plural (الخَواتِمِ الذَّهَبِيَّةِ), and مَعَ أَنَّهُ + أَرْخَصُ بِكَثيرٍ for \"much cheaper\"",
+      "target_words": [
+        "فضي",
+        "أحلى",
+        "ذهب",
+        "رخيص"
+      ],
+      "model_answer": "خاتَمُ جَدَّتي الفِضِّيُّ أَحْلى مِنْ كُلِّ الخَواتِمِ الذَّهَبِيَّةِ في المَحَلِّ، مَعَ أَنَّهُ أَرْخَصُ بِكَثيرٍ.",
+      "reference_translations": [
+        "خاتم جدتي الفضي أحلى من كل الخواتم الذهبية في المحل مع أنه أرخص بكثير",
+        "خاتم جدتي الفضي أجمل من جميع الخواتم الذهبية في المتجر رغم أنه أرخص بكثير",
+        "الخاتم الفضي لجدتي أحلى من كل خواتم الذهب في الدكان مع أن سعره أقل بكثير",
+        "خاتم جدتي الفضي أجمل من كل الخواتم الذهبية في المحل على الرغم من أنه أرخص بكثير"
+      ],
+      "chunks": [
+        {
+          "en": "My grandmother's silver ring is prettier",
+          "accept": [
+            "خاتم جدتي الفضي أحلى",
+            "خاتم جدتي الفضي أجمل",
+            "الخاتم الفضي لجدتي أحلى",
+            "الخاتم الفضي لجدتي أجمل",
+            "الخاتم الفضي الذي لجدتي أحلى",
+            "الخاتم الفضي الذي لجدتي أجمل"
+          ],
+          "mistakes": [
+            {
+              "text": "خاتم الفضي",
+              "rule": "The adjective comes after the whole idafa: خاتم جدتي الفضي",
+              "note": "An adjective of the first noun waits until the idafa ends: خاتمُ جدّتي الفضّيُّ."
+            },
+            {
+              "text": "الخاتم جدتي",
+              "rule": "The first noun of an idafa takes no ال: خاتم جدتي",
+              "note": "\"My grandmother's ring\": خاتمُ جدّتي."
+            },
+            {
+              "text": "الفضية",
+              "rule": "خاتم is masculine: الفضي",
+              "note": "خاتم is masculine: الفضّيُّ."
+            },
+            {
+              "text": "الأحلى",
+              "rule": "\"Prettier than\": أحلى من (no ال)",
+              "note": "The comparative takes no ال: أحلى مِن."
+            },
+            {
+              "text": "جدتي فضي",
+              "rule": "The adjective of a definite idafa takes ال: الفضي",
+              "note": "The idafa is definite, so: خاتمُ جدّتي الفضّيُّ."
+            }
+          ]
+        },
+        {
+          "en": "than all the gold rings in the shop",
+          "accept": [
+            "من كل الخواتم الذهبية في المحل",
+            "من كل الخواتم الذهبية في الدكان",
+            "من كل الخواتم الذهبية في المتجر",
+            "من جميع الخواتم الذهبية في المحل",
+            "من جميع الخواتم الذهبية في الدكان",
+            "من جميع الخواتم الذهبية في المتجر",
+            "من كل خواتم الذهب في المحل",
+            "من كل خواتم الذهب في الدكان",
+            "من كل خواتم الذهب في المتجر",
+            "من جميع خواتم الذهب في المحل",
+            "من جميع خواتم الذهب في الدكان",
+            "من جميع خواتم الذهب في المتجر"
+          ],
+          "mistakes": [
+            {
+              "text": "الخواتم الذهبي",
+              "rule": "A non-human plural: feminine singular الذهبية",
+              "note": "خواتم takes a feminine singular adjective: الخواتمِ الذهبيّةِ."
+            },
+            {
+              "text": "الخواتم ذهبية",
+              "rule": "A definite adjective: الخواتم الذهبية",
+              "note": "Both take ال: الخواتمِ الذهبيّةِ."
+            },
+            {
+              "text": "الخاتمات",
+              "rule": "The plural of خاتم is خواتم",
+              "note": "خاتم has a broken plural: خواتم."
+            },
+            {
+              "text": "كل خاتم ذهبي",
+              "rule": "\"All the gold rings\": كل الخواتم الذهبية",
+              "note": "كلّ خاتمٍ is \"every ring\"; all the rings: كلّ الخواتمِ.",
+              "status": "alternative"
+            }
+          ]
+        },
+        {
+          "en": "even though it is much cheaper",
+          "accept": [
+            "مع أنه أرخص بكثير",
+            "رغم أنه أرخص بكثير",
+            "على الرغم من أنه أرخص بكثير",
+            "بالرغم من أنه أرخص بكثير",
+            "مع أن سعره أقل بكثير",
+            "مع أن ثمنه أقل بكثير",
+            "رغم أن سعره أقل بكثير"
+          ],
+          "mistakes": [
+            {
+              "text": "أنها أرخص",
+              "rule": "The ring is masculine: أنه",
+              "note": "خاتم is masculine: مع أنّه أرخصُ."
+            },
+            {
+              "text": "أكثر رخيصا",
+              "rule": "\"Cheaper\": أرخص",
+              "note": "The comparative of رخيص is أرخص."
+            },
+            {
+              "text": "أكثر رخيص",
+              "rule": "\"Cheaper\": أرخص",
+              "note": "The comparative of رخيص is أرخص."
+            },
+            {
+              "text": "أرخص كثير",
+              "rule": "\"Much cheaper\": أرخص بكثير",
+              "note": "\"Much\" with a comparative: أرخصُ بكثيرٍ."
+            },
+            {
+              "text": "أن أرخص",
+              "rule": "After أنّ comes a pronoun: مع أنه أرخص",
+              "note": "أنّ needs its subject: مع أنّه أرخصُ."
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "خاتمُ جدّتي الفضّيُّ: the adjective after the whole idafa",
+        "أحلى مِن: no ال on the comparative",
+        "الخواتمِ الذهبيّةِ: feminine singular for a non-human plural",
+        "أرخصُ بكثيرٍ: \"much cheaper\""
+      ]
+    },
+    {
+      "position": 3,
+      "english": "If you take the old road you will arrive late, but if you take the new one you will save a whole hour.",
+      "grammar_focus": "إِنْ with two jussives, condition and answer (إِنْ تَأْخُذِ … تَصِلْ … تُوَفِّرْ; the jussive's sukun becomes a kasra before ال), or إِذا + past with فَسَـ in the answer, an accusative state (مُتَأَخِّرًا), and ساعَةً كامِلَةً",
+      "target_words": [
+        "طريق",
+        "وفر",
+        "متأخر"
+      ],
+      "model_answer": "إِنْ تَأْخُذِ الطَّريقَ القَديمَ تَصِلْ مُتَأَخِّرًا، لكِنْ إِنْ تَأْخُذِ الجَديدَ تُوَفِّرْ ساعَةً كامِلَةً.",
+      "reference_translations": [
+        "إن تأخذ الطريق القديم تصل متأخرا لكن إن تأخذ الجديد توفر ساعة كاملة",
+        "إذا أخذت الطريق القديم فستصل متأخرا لكن إذا أخذت الجديد فستوفر ساعة كاملة",
+        "إن أخذت الطريق القديمة وصلت متأخرا ولكن إن تأخذ الطريق الجديدة توفر ساعة كاملة",
+        "إذا أخذت الطريق القديم ستصل متأخرا أما إذا أخذت الطريق الجديد فستختصر ساعة كاملة"
+      ],
+      "chunks": [
+        {
+          "en": "If you take the old road you will arrive late",
+          "accept": [
+            "إن تأخذ الطريق القديم تصل متأخرا",
+            "إن تأخذ الطريق القديمة تصل متأخرا",
+            "إذا أخذت الطريق القديم ستصل متأخرا",
+            "إذا أخذت الطريق القديمة ستصل متأخرا",
+            "إذا أخذت الطريق القديم فستصل متأخرا",
+            "إذا أخذت الطريق القديمة فستصل متأخرا",
+            "إذا أخذت الطريق القديم فسوف تصل متأخرا",
+            "إذا أخذت الطريق القديمة فسوف تصل متأخرا",
+            "إن أخذت الطريق القديم وصلت متأخرا",
+            "إن أخذت الطريق القديمة وصلت متأخرا",
+            "إن أخذت الطريق القديم فستصل متأخرا",
+            "إن أخذت الطريق القديمة فستصل متأخرا"
+          ],
+          "mistakes": [
+            {
+              "text": "تصل متأخر",
+              "rule": "The state is accusative: متأخرا",
+              "note": "How you arrive is a ḥāl, accusative: متأخّرًا."
+            },
+            {
+              "text": "تأخذ الطريق القديم ستصل",
+              "rule": "After إنْ + jussive, the answer is jussive too: تصل (or فستصل)",
+              "note": "With إنْ تأخذْ, answer with a jussive: تصلْ; or start the answer with فـ: فستصلُ."
+            },
+            {
+              "text": "إذا تأخذ",
+              "rule": "إذا takes a past verb: إذا أخذت",
+              "note": "After إذا the verb is past: إذا أخذتَ."
+            }
+          ]
+        },
+        {
+          "en": "but if you take the new one",
+          "accept": [
+            "لكن إن تأخذ الجديد",
+            "لكن إن تأخذ الجديدة",
+            "لكن إن تأخذ الطريق الجديد",
+            "لكن إن تأخذ الطريق الجديدة",
+            "لكن إذا أخذت الجديد",
+            "لكن إذا أخذت الجديدة",
+            "لكن إذا أخذت الطريق الجديد",
+            "لكن إذا أخذت الطريق الجديدة",
+            "ولكن إذا أخذت الجديد",
+            "ولكن إذا أخذت الجديدة",
+            "ولكن إذا أخذت الطريق الجديد",
+            "ولكن إذا أخذت الطريق الجديدة",
+            "لكن إن أخذت الجديد",
+            "لكن إن أخذت الجديدة",
+            "لكن إن أخذت الطريق الجديد",
+            "لكن إن أخذت الطريق الجديدة",
+            "ولكن إن تأخذ الجديد",
+            "ولكن إن تأخذ الجديدة",
+            "ولكن إن تأخذ الطريق الجديد",
+            "ولكن إن تأخذ الطريق الجديدة",
+            "أما إذا أخذت الجديد",
+            "أما إذا أخذت الجديدة",
+            "أما إذا أخذت الطريق الجديد",
+            "أما إذا أخذت الطريق الجديدة"
+          ],
+          "mistakes": [
+            {
+              "text": "لكن أن",
+              "rule": "\"If\": إن / إذا (not أنْ)",
+              "note": "أنْ is \"that\"; \"if\" is إنْ or إذا.",
+              "strict": true
+            },
+            {
+              "text": "لكن إذا تأخذ",
+              "rule": "إذا takes a past verb: إذا أخذت",
+              "note": "After إذا the verb is past: إذا أخذتَ."
+            },
+            {
+              "text": "أخذتي",
+              "rule": "MSA: أخذتِ (no ي)",
+              "note": "The feminine \"you\" ending is a kasra: أخذتِ, not أخذتي."
+            }
+          ]
+        },
+        {
+          "en": "you will save a whole hour",
+          "accept": [
+            "توفر ساعة كاملة",
+            "فستوفر ساعة كاملة",
+            "ستوفر ساعة كاملة",
+            "فسوف توفر ساعة كاملة",
+            "وفرت ساعة كاملة",
+            "تختصر ساعة كاملة",
+            "فستختصر ساعة كاملة",
+            "ستختصر ساعة كاملة"
+          ],
+          "mistakes": [
+            {
+              "text": "ساعة كامل",
+              "rule": "ساعة is feminine: كاملة",
+              "note": "ساعة is feminine: ساعةً كاملةً."
+            },
+            {
+              "text": "ستوفرين",
+              "rule": "You (one person, m.): ستوفر",
+              "note": "Unless you mean a woman, ستوفّرُ.",
+              "status": "alternative"
+            },
+            {
+              "text": "ساعات",
+              "rule": "A whole hour: ساعة",
+              "note": "One hour: ساعةً."
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "إنْ تأخذِ … تصلْ: both verbs jussive",
+        "or إذا أخذتَ … فستصلُ",
+        "متأخّرًا: the state is accusative",
+        "ساعةً كاملةً"
+      ]
+    }
+  ]
+}
