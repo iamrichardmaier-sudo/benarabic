@@ -136,20 +136,28 @@ SM-2 interval and ease maths, the same 1.3–2.5 ease clamp, the same local-cale
 handling. Grades made on the phone and grades made in the browser produce identical
 schedules.
 
-### Practising this week's words
+### What to study: the menu
 
-Running the script with words due *and* words learned in the last seven days asks which you
-want. **Review** is the day's schedule as usual. **Practise** runs this week's words again
-whether or not any of them are due.
+Running the script opens a menu: **Review N due** (the day's schedule as usual),
+**Practise this week's N** (the words learned in the last seven days, due or not) and
+**Study a deck**. Options with nothing in them are left out. When nothing is due and
+nothing is new, the menu says *All caught up* and offers **Study a deck** and
+**Font & background**.
 
-Practice changes nothing on the schedule — not the grades, not the intervals, not the widget's count (it does earn half XP; see below). The
-point of it is extra exposure on demand, and moving the schedule there would push this
-week's words further out every time you ran the set again. The page says
+**Study a deck** lists the decks in your Learn section, in the app's order and under your
+own names for them, each with its card count and how many are due. Pick one, then:
+
+- **Review the N due**: only that deck's due cards, graded and rescheduled like any review.
+- **Practise all N**: the whole deck, shuffled.
+- **Practise 20 at random**: offered for decks of more than 25 cards.
+
+**Back** on either list returns to the menu.
+
+Practice, from this week's words or a deck, changes nothing on the schedule: not the grades, not the intervals, not the widget's count (it does earn half XP; see below). The
+point of it is extra exposure on demand, and moving the schedule there would push the
+words further out every time you ran the set again. The page says
 *Practice · nothing is rescheduled* along the top so there is never a question of whether
 it counted.
-
-If only one of the two has anything in it, the script goes straight into that one rather
-than showing a menu with a single item.
 
 ### Sentence cards
 

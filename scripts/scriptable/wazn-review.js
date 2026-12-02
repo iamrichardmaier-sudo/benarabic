@@ -672,7 +672,7 @@ function restHeaders(token) {
 // Everything the answer side of a card shows. The page reads these field names
 // straight off the row, so this list and the markup have to stay in step.
 const CARD_COLUMNS = [
-  "id", "word", "word_voweled", "english", "image_url",
+  "id", "word_id", "word", "word_voweled", "english", "image_url",
   "root", "word_type", "verb_form",
   "fusha_plural", "shaami", "shaami_plural",
   "past_tense", "present_tense", "masdar_form", "companion_forms",
@@ -685,7 +685,7 @@ const CARD_COLUMNS = [
 // deck rather than just the due ones, and is only used to list words that
 // share a root or a pattern.
 const DECK_COLUMNS = [
-  "id", "word", "word_voweled", "english", "root", "verb_form",
+  "id", "word_id", "word", "word_voweled", "english", "root", "verb_form",
 ].join(",");
 
 // See-also lists, not concordances — the same instinct as the web app's
@@ -1634,6 +1634,135 @@ async function fetchRecentCards(token) {
   req.headers = restHeaders(token);
   const rows = await req.loadJSON();
   return Array.isArray(rows) ? rows : [];
+}
+
+// ---- Decks ----
+
+/**
+ * The decks in the learner's Learn section, in the app's order, each with the
+ * learner's cards in it. The learner's own name for a deck wins over the
+ * published one. Empty when anything fails: the menu then simply has no decks.
+ */
+async function fetchMyDecks(token) {
+  const get = async (url) => {
+    const req = new Request(url);
+    req.headers = restHeaders(token);
+    const rows = await req.loadJSON();
+    return Array.isArray(rows) ? rows : [];
+  };
+  const held = await get(`${SUPABASE_URL}/rest/v1/user_decks?select=deck_id,custom_title`);
+  if (!held.length) return [];
+  const ids = held.map((h) => h.deck_id);
+  const list = ids.map(encodeURIComponent).join(",");
+  const meta = await get(`${SUPABASE_URL}/rest/v1/decks?select=id,title,created_at&id=in.(${list})&order=created_at.asc`);
+
+  // Which bank words each deck holds, a page at a time.
+  const words = new Map(ids.map((id) => [id, new Set()]));
+  for (let from = 0; ; from += 1000) {
+    const req = new Request(`${SUPABASE_URL}/rest/v1/deck_words?select=deck_id,word_id&deck_id=in.(${list})&order=deck_id,word_id&limit=1000&offset=${from}`);
+    req.headers = restHeaders(token);
+    const rows = await req.loadJSON();
+    if (!Array.isArray(rows)) break;
+    for (const r of rows) if (words.has(r.deck_id)) words.get(r.deck_id).add(r.word_id);
+    if (rows.length < 1000) break;
+  }
+
+  const custom = new Map(held.map((h) => [h.deck_id, h.custom_title]));
+  return meta.map((d) => ({ id: d.id, title: custom.get(d.id) || d.title, wordIds: words.get(d.id) || new Set() }));
+}
+
+/** The learner's learned cards for the given bank words, in batches. */
+async function fetchCardsForWords(token, wordIds) {
+  const ids = [...wordIds];
+  const out = [];
+  for (let i = 0; i < ids.length; i += 80) {
+    const batch = ids.slice(i, i + 80).map(encodeURIComponent).join(",");
+    const req = new Request(
+      `${SUPABASE_URL}/rest/v1/flashcards?select=${CARD_COLUMNS}&learning_stage=eq.graduated&word_id=in.(${batch})`
+    );
+    req.headers = restHeaders(token);
+    const rows = await req.loadJSON();
+    if (Array.isArray(rows)) out.push(...rows);
+  }
+  return out;
+}
+
+function shuffled(xs) {
+  const a = [...xs];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+/**
+ * "Study a deck": pick a deck, then how much of it. Returns the cards and
+ * whether the session is practice (nothing rescheduled), or null if the
+ * learner backs out.
+ */
+async function chooseDeckSession(token, due) {
+  let decks;
+  try {
+    decks = await fetchMyDecks(token);
+  } catch (e) {
+    decks = [];
+  }
+  if (!decks.length) {
+    const a = new Alert();
+    a.title = "No decks";
+    a.message = "Add a deck to your Learn section in the app first.";
+    a.addAction("OK");
+    await a.presentAlert();
+    return null;
+  }
+
+  // Counts come from the cards already in hand: the due set, and the whole
+  // deck's word ids against the learner's cards.
+  let mine = new Set();
+  try {
+    mine = new Set((await fetchDeck(token)).map((c) => c.word_id).filter(Boolean));
+  } catch (e) {
+    /* counts fall back to the deck's size */
+  }
+  const rows = decks.map((d) => {
+    const cards = mine.size ? [...d.wordIds].filter((w) => mine.has(w)).length : d.wordIds.size;
+    const dueHere = due.filter((c) => d.wordIds.has(c.word_id));
+    return { ...d, cards, dueHere };
+  }).filter((d) => d.cards > 0);
+
+  const pick = new Alert();
+  pick.title = "Study a deck";
+  pick.message = "Which deck?";
+  for (const d of rows) pick.addAction(`${d.title} \u00b7 ${d.cards} cards${d.dueHere.length ? ` \u00b7 ${d.dueHere.length} due` : ""}`);
+  pick.addCancelAction("Back");
+  const n = await pick.presentAlert();
+  if (n === -1) return "back";
+  const deck = rows[n];
+
+  const how = new Alert();
+  how.title = deck.title;
+  how.message = `${deck.cards} cards${deck.dueHere.length ? ` \u00b7 ${deck.dueHere.length} due now` : " \u00b7 none due"}`;
+  const options = [];
+  if (deck.dueHere.length) {
+    how.addAction(`Review the ${deck.dueHere.length} due`);
+    options.push("due");
+  }
+  how.addAction(`Practise all ${deck.cards}`);
+  options.push("all");
+  if (deck.cards > 25) {
+    how.addAction("Practise 20 at random");
+    options.push("twenty");
+  }
+  how.addCancelAction("Back");
+  const m = await how.presentAlert();
+  if (m === -1) return "back";
+  const choice = options[m];
+  if (choice === "due") return { cards: deck.dueHere, practice: false };
+
+  const cards = shuffled(await fetchCardsForWords(token, deck.wordIds));
+  if (!cards.length) return null;
+  return { cards: choice === "twenty" ? cards.slice(0, 20) : cards, practice: true };
 }
 
 /** Every card in the deck, due or not — the pool the "also in your deck" and
@@ -2796,32 +2925,55 @@ async function runReview() {
     at: Date.now(),
   });
 
-  if (due.length === 0 && recent.length === 0) {
+  // The menu: due cards, this week's words, a deck of choice. Backing out of
+  // the deck picker comes back here.
+  let practice = false;
+  let cards = null;
+  while (!cards) {
     const a = new Alert();
-    a.title = "All caught up";
-    a.message = "Nothing is due, and nothing new this week to run again.";
-    a.addAction("OK");
-    a.addAction("Font & background");
-    if ((await a.presentAlert()) === 1) await runStyle(token);
-    return;
-  }
-
-  // Both on offer: ask. One of them: go straight in, since a menu with a
-  // single item is a tap for nothing.
-  let practice = due.length === 0;
-  if (due.length > 0 && recent.length > 0) {
-    const a = new Alert();
-    a.title = "What would you like to do?";
-    a.message = `${due.length} due \u00b7 ${recent.length} learned this week`;
-    a.addAction(`Review ${due.length} due`);
-    a.addAction(`Practise this week\u2019s ${recent.length}`);
+    const actions = [];
+    if (due.length === 0 && recent.length === 0) {
+      a.title = "All caught up";
+      a.message = "Nothing is due, and nothing new this week. Study a deck instead?";
+    } else {
+      a.title = "What would you like to do?";
+      a.message = [due.length ? `${due.length} due` : "", recent.length ? `${recent.length} learned this week` : ""].filter(Boolean).join(" \u00b7 ");
+    }
+    if (due.length) {
+      a.addAction(`Review ${due.length} due`);
+      actions.push("due");
+    }
+    if (recent.length) {
+      a.addAction(`Practise this week\u2019s ${recent.length}`);
+      actions.push("recent");
+    }
+    a.addAction("Study a deck");
+    actions.push("deck");
+    if (due.length === 0 && recent.length === 0) {
+      a.addAction("Font & background");
+      actions.push("style");
+    }
     a.addCancelAction("Cancel");
     const choice = await a.presentAlert();
     if (choice === -1) return;
-    practice = choice === 1;
+    const act = actions[choice];
+    if (act === "due") {
+      cards = due;
+      practice = false;
+    } else if (act === "recent") {
+      cards = recent;
+      practice = true;
+    } else if (act === "style") {
+      await runStyle(token);
+      return;
+    } else {
+      const session = await chooseDeckSession(token, due);
+      if (session === "back") continue;
+      if (!session) return;
+      cards = session.cards;
+      practice = session.practice;
+    }
   }
-
-  const cards = practice ? recent : due;
 
   // The see-also lists are assembled before the session opens, because the
   // page cannot fetch anything once it is on screen. Failing here costs the
