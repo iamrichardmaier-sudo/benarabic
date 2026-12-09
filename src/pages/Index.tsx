@@ -72,6 +72,7 @@ import { Skeleton } from '@/components/ui/skeleton';
 import { parsePath, pathFor, type View } from '@/lib/app-routes';
 import { FlashCard, Rating, createCard, reviewCard, getDueCards, getLearnableCards, parseWordLine, scheduleFields, nextWave, isSentence } from '@/lib/spaced-repetition';
 import SentenceOrder from '@/components/SentenceOrder';
+import VowelingDrill from '@/components/VowelingDrill';
 import { useCardMix } from '@/hooks/useCardMix';
 import CardMixPicker from '@/components/CardMixPicker';
 import { countKind, learnQueue, learnSplit, type CardMix } from '@/lib/learn-filter';
@@ -1104,6 +1105,10 @@ const Index = () => {
 
         {view === 'moodDrill' && (
           <VerbMoodDrill onBack={() => setView('learnHub')} />
+        )}
+
+        {view === 'vowelDrill' && (
+          <VowelingDrill userId={user?.id} onBack={() => setView('learnHub')} onEarn={earn} />
         )}
 
         {view === 'numbersDrill' && (

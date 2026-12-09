@@ -6,7 +6,7 @@ describe('app routes', () => {
     const views: View[] = ['home', 'learnHub', 'learnCards', 'lookup', 'rootExplorer', 'verbForms',
       'conjugationDrill', 'prepositionDrill', 'numbersDrill', 'moodDrill', 'participleDrill', 'translationPractice', 'memorize', 'listenCards', 'review', 'deck',
       'learnDecks', 'deckBuilder', 'settings', 'add', 'importWords', 'anki', 'deckExport', 'relearn', 'deckReview', 'pdfToAudio', 'adminDecks', 'feedback',
-      'cloze', 'earTraining', 'stats'];
+      'cloze', 'earTraining', 'stats', 'vowelDrill'];
     for (const view of views) {
       const path = pathFor({ tab: 'home', view });
       expect(parsePath(path)?.view).toBe(view);

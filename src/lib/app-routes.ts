@@ -14,7 +14,7 @@ export type View =
   | 'home' | 'learnHub' | 'library' | 'settings'
   | 'add' | 'review' | 'deck' | 'learnCards' | 'lookup'
   | 'conjugationDrill' | 'prepositionDrill' | 'numbersDrill' | 'moodDrill' | 'participleDrill' | 'translationPractice' | 'memorize' | 'listenCards' | 'rootExplorer' | 'formExplorer' | 'verbForms' | 'anki' | 'deckExport' | 'relearn' | 'deckReview'
-  | 'pdfToAudio' | 'dictionary' | 'cloze' | 'earTraining' | 'stats'
+  | 'pdfToAudio' | 'dictionary' | 'cloze' | 'earTraining' | 'stats' | 'vowelDrill'
   | 'learnDecks' | 'deckBuilder' | 'adminDecks' | 'importWords' | 'podcast' | 'feedback';
 
 export interface AppLocation {
@@ -47,6 +47,7 @@ const PATHS: Record<Exclude<View, 'library' | 'podcast' | 'dictionary'>, string>
   memorize: '/learn/memorize',
   listenCards: '/learn/listen',
   cloze: '/learn/fill-in',
+  vowelDrill: '/learn/vowels',
   earTraining: '/learn/ear',
   stats: '/learn/progress',
   review: '/review',
