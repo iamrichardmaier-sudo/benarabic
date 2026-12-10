@@ -1,0 +1,517 @@
+{
+  "day": "2026-12-10",
+  "format": "See supabase/answer-keys/README.md.",
+  "sentences": [
+    {
+      "position": 1,
+      "english": "It turned out that the polite young man who had helped us was an outstanding student at the university where my father works.",
+      "grammar_focus": "تَبَيَّنَ أَنَّ (the MSA for Shaami طِلِع إنّو) + an accusative noun, its adjective and a relative clause, then a nominative predicate (أَنَّ الشّابَّ المُؤَدَّبَ الَّذي ساعَدَنا طالِبٌ مُتَفَوِّقٌ), and a relative clause on a feminine place noun with its returning pronoun (الجامِعَةِ الَّتي يَعْمَلُ فيها أَبي)",
+      "target_words": [
+        "طلع إنّو (تبيّن أنّ)",
+        "مؤدّب",
+        "متفوّق"
+      ],
+      "model_answer": "تَبَيَّنَ أَنَّ الشّابَّ المُؤَدَّبَ الَّذي ساعَدَنا طالِبٌ مُتَفَوِّقٌ في الجامِعَةِ الَّتي يَعْمَلُ فيها أَبي.",
+      "reference_translations": [
+        "تبين أن الشاب المؤدب الذي ساعدنا طالب متفوق في الجامعة التي يعمل فيها أبي",
+        "اتضح أن الشاب المؤدب الذي كان قد ساعدنا كان طالبا متفوقا في الجامعة التي يعمل بها والدي",
+        "تبين لنا أن الشاب المؤدب الذي ساعدنا هو طالب متفوق في الجامعة حيث يعمل أبي",
+        "ظهر أن الشاب المؤدب الذي ساعدنا طالب متفوق في الجامعة التي يعمل فيها والدي"
+      ],
+      "chunks": [
+        {
+          "en": "It turned out that the polite young man who had helped us",
+          "accept": [
+            "تبين أن الشاب المؤدب الذي ساعدنا",
+            "تبين أن الشاب المؤدب الذي كان قد ساعدنا",
+            "تبين أن الشاب المؤدب الذي كان ساعدنا",
+            "اتضح أن الشاب المؤدب الذي ساعدنا",
+            "اتضح أن الشاب المؤدب الذي كان قد ساعدنا",
+            "اتضح أن الشاب المؤدب الذي كان ساعدنا",
+            "ظهر أن الشاب المؤدب الذي ساعدنا",
+            "ظهر أن الشاب المؤدب الذي كان قد ساعدنا",
+            "ظهر أن الشاب المؤدب الذي كان ساعدنا",
+            "تبين لنا أن الشاب المؤدب الذي ساعدنا",
+            "تبين لنا أن الشاب المؤدب الذي كان قد ساعدنا",
+            "تبين لنا أن الشاب المؤدب الذي كان ساعدنا",
+            "اتضح لنا أن الشاب المؤدب الذي ساعدنا",
+            "اتضح لنا أن الشاب المؤدب الذي كان قد ساعدنا",
+            "اتضح لنا أن الشاب المؤدب الذي كان ساعدنا"
+          ],
+          "mistakes": [
+            {
+              "text": "طلع",
+              "rule": "That is Shaami; in MSA: تبين أن",
+              "note": "طلع إنّو is spoken Levantine; written Arabic says تبيّن أنّ or اتّضح أنّ."
+            },
+            {
+              "text": "الشاب مؤدب",
+              "rule": "The adjective takes ال like its noun: الشاب المؤدب",
+              "note": "A definite noun takes a definite adjective: الشابَّ المؤدَّبَ."
+            },
+            {
+              "text": "الذين ساعدنا",
+              "rule": "One young man: الذي",
+              "note": "The relative pronoun agrees with الشاب: الذي."
+            },
+            {
+              "text": "التي ساعدنا",
+              "rule": "الشاب is masculine: الذي",
+              "note": "The relative pronoun agrees with الشاب: الذي."
+            },
+            {
+              "text": "الذي ساعدتنا",
+              "rule": "He helped us: ساعدنا",
+              "note": "The young man helped: ساعدَنا."
+            }
+          ]
+        },
+        {
+          "en": "was an outstanding student at the university",
+          "accept": [
+            "طالب متفوق في الجامعة",
+            "كان طالبا متفوقا في الجامعة",
+            "هو طالب متفوق في الجامعة"
+          ],
+          "mistakes": [
+            {
+              "text": "ساعدنا طالبا",
+              "rule": "After أنّ the predicate is nominative: طالب متفوق",
+              "note": "أنّ makes its noun accusative, but the predicate stays nominative: طالبٌ متفوّقٌ (or كان طالبًا متفوّقًا)."
+            },
+            {
+              "text": "كان طالب",
+              "rule": "After كان the predicate is accusative: كان طالبا متفوقا",
+              "note": "كان takes an accusative: كان طالبًا متفوّقًا."
+            },
+            {
+              "text": "طالبا متفوق",
+              "rule": "The adjective agrees in case: طالبا متفوقا",
+              "note": "Both take the same ending: طالبًا متفوّقًا."
+            },
+            {
+              "text": "طالب متفوقة",
+              "rule": "He is a man: متفوق",
+              "note": "The adjective agrees with طالب: متفوّقٌ."
+            },
+            {
+              "text": "متفوق طالب",
+              "rule": "The adjective follows the noun: طالب متفوق",
+              "note": "Noun first: طالبٌ متفوّقٌ."
+            }
+          ]
+        },
+        {
+          "en": "where my father works",
+          "accept": [
+            "التي يعمل فيها أبي",
+            "التي يعمل بها أبي",
+            "التي يعمل فيها والدي",
+            "التي يعمل بها والدي",
+            "حيث يعمل أبي",
+            "حيث يعمل والدي",
+            "التي يشتغل فيها أبي"
+          ],
+          "mistakes": [
+            {
+              "text": "التي يعمل أبي",
+              "rule": "The relative clause needs its pronoun: التي يعمل فيها أبي",
+              "note": "Point back to the university: التي يعمل فيها أبي."
+            },
+            {
+              "text": "التي أبي يعمل",
+              "rule": "The relative clause needs its pronoun: التي يعمل فيها أبي",
+              "note": "Point back to the university: التي يعمل فيها أبي."
+            },
+            {
+              "text": "الذي أبي يعمل",
+              "rule": "جامعة is feminine, and the clause needs its pronoun: التي يعمل فيها أبي",
+              "note": "الجامعةِ التي يعمل فيها أبي."
+            },
+            {
+              "text": "الجامعة الذي",
+              "rule": "جامعة is feminine: التي",
+              "note": "الجامعةِ التي."
+            },
+            {
+              "text": "أين يعمل",
+              "rule": "أين only asks \"where?\": use التي … فيها or حيث",
+              "note": "In a statement say التي يعمل فيها أبي, or حيث يعمل أبي."
+            },
+            {
+              "text": "يعمل فيه أبي",
+              "rule": "جامعة is feminine: فيها",
+              "note": "The pronoun refers to the university: فيها."
+            },
+            {
+              "text": "في جامعة التي",
+              "rule": "التي needs a definite noun: في الجامعة التي",
+              "note": "Add ال: في الجامعةِ التي."
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "تبيّن أنّ (MSA for طلع إنّو)",
+        "أنّ الشابَّ المؤدَّبَ … طالبٌ متفوّقٌ: nominative predicate",
+        "الجامعة التي يعمل فيها أبي: the returning pronoun"
+      ]
+    },
+    {
+      "position": 2,
+      "english": "There is no doubt that drugs harm the body and the blood, so young people must stay away from them, even if their friends pressure them.",
+      "grammar_focus": "لا النافية للجنس (لا شَكَّ في أَنَّ), a non-human plural with a feminine singular verb and pronoun (المُخَدِّراتِ تَضُرُّ … عَنْها), يَجِبُ عَلى + أَنْ + a plural subjunctive that drops its ن (أَنْ يَبْتَعِدوا عَنْها), and حَتّى لَوْ with a singular verb before a plural subject (ضَغَطَ عَلَيْهِمْ أَصْدِقاؤُهُمْ)",
+      "target_words": [
+        "مخدرات",
+        "جسم",
+        "دم"
+      ],
+      "model_answer": "لا شَكَّ في أَنَّ المُخَدِّراتِ تَضُرُّ الجِسْمَ والدَّمَ، لِذلِكَ يَجِبُ عَلى الشَّبابِ أَنْ يَبْتَعِدوا عَنْها، حَتّى لَوْ ضَغَطَ عَلَيْهِمْ أَصْدِقاؤُهُمْ.",
+      "reference_translations": [
+        "لا شك في أن المخدرات تضر الجسم والدم لذلك يجب على الشباب أن يبتعدوا عنها حتى لو ضغط عليهم أصدقاؤهم",
+        "مما لا شك فيه أن المخدرات مضرة بالجسم والدم لذا على الشباب الابتعاد عنها حتى لو كان أصدقاؤهم يضغطون عليهم",
+        "لا شك أن المخدرات تؤذي الجسم والدم فيجب على الشباب أن يبتعدوا عنها حتى إن ضغط عليهم أصدقاؤهم",
+        "ليس هناك شك في أن المخدرات تضر بالجسد والدم لذلك ينبغي على الشباب أن يبتعدوا عنها وإن ضغط عليهم أصدقاؤهم"
+      ],
+      "chunks": [
+        {
+          "en": "There is no doubt that drugs harm the body and the blood",
+          "accept": [
+            "لا شك في أن المخدرات تضر الجسم والدم",
+            "لا شك في أن المخدرات تضر بالجسم والدم",
+            "لا شك في أن المخدرات تؤذي الجسم والدم",
+            "لا شك في أن المخدرات مضرة بالجسم والدم",
+            "لا شك في أن المخدرات ضارة بالجسم والدم",
+            "لا شك في أن المخدرات تضر الجسد والدم",
+            "لا شك في أن المخدرات تضر بالجسد والدم",
+            "لا شك أن المخدرات تضر الجسم والدم",
+            "لا شك أن المخدرات تضر بالجسم والدم",
+            "لا شك أن المخدرات تؤذي الجسم والدم",
+            "لا شك أن المخدرات مضرة بالجسم والدم",
+            "لا شك أن المخدرات ضارة بالجسم والدم",
+            "لا شك أن المخدرات تضر الجسد والدم",
+            "لا شك أن المخدرات تضر بالجسد والدم",
+            "مما لا شك فيه أن المخدرات تضر الجسم والدم",
+            "مما لا شك فيه أن المخدرات تضر بالجسم والدم",
+            "مما لا شك فيه أن المخدرات تؤذي الجسم والدم",
+            "مما لا شك فيه أن المخدرات مضرة بالجسم والدم",
+            "مما لا شك فيه أن المخدرات ضارة بالجسم والدم",
+            "مما لا شك فيه أن المخدرات تضر الجسد والدم",
+            "مما لا شك فيه أن المخدرات تضر بالجسد والدم",
+            "ليس هناك شك في أن المخدرات تضر الجسم والدم",
+            "ليس هناك شك في أن المخدرات تضر بالجسم والدم",
+            "ليس هناك شك في أن المخدرات تؤذي الجسم والدم",
+            "ليس هناك شك في أن المخدرات مضرة بالجسم والدم",
+            "ليس هناك شك في أن المخدرات ضارة بالجسم والدم",
+            "ليس هناك شك في أن المخدرات تضر الجسد والدم",
+            "ليس هناك شك في أن المخدرات تضر بالجسد والدم",
+            "لا شك بأن المخدرات تضر الجسم والدم",
+            "لا شك بأن المخدرات تضر بالجسم والدم",
+            "لا شك بأن المخدرات تؤذي الجسم والدم",
+            "لا شك بأن المخدرات مضرة بالجسم والدم",
+            "لا شك بأن المخدرات ضارة بالجسم والدم",
+            "لا شك بأن المخدرات تضر الجسد والدم",
+            "لا شك بأن المخدرات تضر بالجسد والدم"
+          ],
+          "mistakes": [
+            {
+              "text": "المخدرات يضر",
+              "rule": "A non-human plural takes a feminine singular verb: تضر",
+              "note": "Things in the plural are treated as feminine singular: المخدّراتُ تضرّ."
+            },
+            {
+              "text": "يضرون",
+              "rule": "A non-human plural takes a feminine singular verb: تضر",
+              "note": "Drugs are not people: المخدّراتُ تضرّ."
+            },
+            {
+              "text": "المخدرات مضر",
+              "rule": "A non-human plural takes a feminine adjective: مضرة",
+              "note": "المخدّراتُ مضرّةٌ بالجسم."
+            },
+            {
+              "text": "مخدرات مضر",
+              "rule": "A non-human plural takes a feminine adjective: المخدرات مضرة",
+              "note": "المخدّراتُ مضرّةٌ بالجسم."
+            },
+            {
+              "text": "أن مخدرات",
+              "rule": "Drugs in general take ال: أن المخدرات",
+              "note": "A general statement uses the article: أنّ المخدّراتِ."
+            },
+            {
+              "text": "لا شكا",
+              "rule": "After لا النافية للجنس: لا شك",
+              "note": "No tanween after لا of absolute negation: لا شكَّ."
+            }
+          ]
+        },
+        {
+          "en": "so young people must stay away from them",
+          "accept": [
+            "لذلك يجب على الشباب أن يبتعدوا عنها",
+            "لذلك يجب على الشباب الابتعاد عنها",
+            "لذا يجب على الشباب أن يبتعدوا عنها",
+            "لذا يجب على الشباب الابتعاد عنها",
+            "لذلك على الشباب أن يبتعدوا عنها",
+            "لذلك على الشباب الابتعاد عنها",
+            "فيجب على الشباب أن يبتعدوا عنها",
+            "فيجب على الشباب الابتعاد عنها",
+            "لذلك يجب على الشبان أن يبتعدوا عنها",
+            "لذلك يجب على الشبان الابتعاد عنها",
+            "لذا على الشباب أن يبتعدوا عنها",
+            "لذا على الشباب الابتعاد عنها",
+            "لذلك ينبغي على الشباب أن يبتعدوا عنها",
+            "لذلك ينبغي على الشباب الابتعاد عنها",
+            "لذلك ينبغي للشباب أن يبتعدوا عنها",
+            "لذلك ينبغي للشباب الابتعاد عنها",
+            "فعلى الشباب أن يبتعدوا عنها",
+            "فعلى الشباب الابتعاد عنها"
+          ],
+          "mistakes": [
+            {
+              "text": "أن يبتعدون",
+              "rule": "After أنْ the plural subjunctive drops its ن: يبتعدوا",
+              "note": "أنْ + subjunctive: أنْ يبتعدوا."
+            },
+            {
+              "text": "يبتعدون منها",
+              "rule": "ابتعد takes عن, and after أنْ the ن drops: أن يبتعدوا عنها",
+              "note": "أنْ يبتعدوا عنها."
+            },
+            {
+              "text": "يبتعدوا منها",
+              "rule": "ابتعد takes عن",
+              "note": "Stay away from: يبتعدوا عنها."
+            },
+            {
+              "text": "الابتعاد منها",
+              "rule": "ابتعد takes عن",
+              "note": "Stay away from: الابتعادُ عنها."
+            },
+            {
+              "text": "يبتعدوا عنهم",
+              "rule": "Drugs are a non-human plural: عنها",
+              "note": "The pronoun for things is feminine singular: عنها."
+            },
+            {
+              "text": "الابتعاد عنهم",
+              "rule": "Drugs are a non-human plural: عنها",
+              "note": "The pronoun for things is feminine singular: عنها."
+            },
+            {
+              "text": "يجب الشباب",
+              "rule": "يجب takes على for the person: يجب على الشباب",
+              "note": "يجب على + the person: يجب على الشباب."
+            }
+          ]
+        },
+        {
+          "en": "even if their friends pressure them",
+          "accept": [
+            "حتى لو ضغط عليهم أصدقاؤهم",
+            "حتى لو ضغط أصدقاؤهم عليهم",
+            "حتى لو كان أصدقاؤهم يضغطون عليهم",
+            "حتى إن ضغط عليهم أصدقاؤهم",
+            "وإن ضغط عليهم أصدقاؤهم",
+            "حتى لو أصدقاؤهم ضغطوا عليهم",
+            "حتى إذا ضغط عليهم أصدقاؤهم"
+          ],
+          "mistakes": [
+            {
+              "text": "ضغطوا عليهم",
+              "rule": "A verb before its subject stays singular: ضغط عليهم أصدقاؤهم",
+              "note": "With the verb first, keep it singular: ضغطَ عليهم أصدقاؤهم."
+            },
+            {
+              "text": "أصدقائهم",
+              "rule": "The friends are the subject: أصدقاؤهم",
+              "note": "As the subject the hamza sits on و: أصدقاؤُهم.",
+              "strict": true
+            },
+            {
+              "text": "ضغط لهم",
+              "rule": "ضغط takes على: ضغط عليهم",
+              "note": "Pressure someone: ضغط عليهم."
+            },
+            {
+              "text": "ضغطهم",
+              "rule": "ضغط takes على: ضغط عليهم",
+              "note": "Pressure someone: ضغط عليهم."
+            },
+            {
+              "text": "حتى لو يضغط",
+              "rule": "After لو use the past (or كان + present): ضغط",
+              "note": "لو is followed by a past verb: حتى لو ضغطَ."
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "لا شكَّ في أنّ",
+        "المخدّراتُ تضرّ … عنها: feminine singular for things",
+        "أنْ يبتعدوا: the ن drops",
+        "ضغطَ عليهم أصدقاؤُهم: singular verb first"
+      ]
+    },
+    {
+      "position": 3,
+      "english": "How beautiful my niece's face is! She has long black hair, and she looks exactly like her grandmother when she was young.",
+      "grammar_focus": "the exclamation ما أَفْعَلَ + an accusative idafa (ما أَجْمَلَ وَجْهَ ابْنَةِ أُخْتي), possession with لَها + an indefinite noun and its adjectives (شَعْرٌ أَسْوَدُ طَويلٌ, شَعْر being masculine and أَسْوَد a diptote), شابَهَ / أَشْبَهَ — تُشْبِهُ with a direct object (no مِثْل), and كانَ + an accusative predicate (عِنْدَما كانَتْ شابَّةً)",
+      "target_words": [
+        "وجه",
+        "شعر"
+      ],
+      "model_answer": "ما أَجْمَلَ وَجْهَ ابْنَةِ أُخْتي! لَها شَعْرٌ أَسْوَدُ طَويلٌ، وَهِيَ تُشْبِهُ جَدَّتَها تَمامًا عِنْدَما كانَتْ شابَّةً.",
+      "reference_translations": [
+        "ما أجمل وجه ابنة أختي لها شعر أسود طويل وهي تشبه جدتها تماما عندما كانت شابة",
+        "ما أجمل وجه بنت أخي عندها شعر طويل أسود وتشبه جدتها تماما في شبابها",
+        "ما أجمل وجه ابنة أخي شعرها أسود وطويل وهي تشبه تماما جدتها حين كانت شابة",
+        "ما أجمل وجه بنت أختي لديها شعر أسود طويل وتشبه جدتها تماما أيام شبابها"
+      ],
+      "chunks": [
+        {
+          "en": "How beautiful my niece's face is",
+          "accept": [
+            "ما أجمل وجه ابنة أختي",
+            "ما أجمل وجه ابنة أخي",
+            "ما أجمل وجه بنت أختي",
+            "ما أجمل وجه بنت أخي"
+          ],
+          "mistakes": [
+            {
+              "text": "ما جميل",
+              "rule": "The exclamation uses the أفعل form: ما أجمل",
+              "note": "\"How beautiful!\" is ما أجملَ + accusative."
+            },
+            {
+              "text": "كم جميل",
+              "rule": "The classical exclamation is ما أجمل",
+              "note": "كم هو جميل is heard in modern writing; the standard form is ما أجملَ وجهَها.",
+              "status": "alternative"
+            },
+            {
+              "text": "أجمل الوجه",
+              "rule": "In an idafa the first noun has no ال: وجه ابنة أختي",
+              "note": "Drop the article: ما أجملَ وجهَ ابنةِ أختي."
+            },
+            {
+              "text": "وجه من",
+              "rule": "Use an idafa: وجه ابنة أختي",
+              "note": "\"My niece's face\": وجهَ ابنةِ أختي."
+            },
+            {
+              "text": "ابن أختي",
+              "rule": "A niece is a girl: ابنة أختي",
+              "note": "ابن is a nephew; a niece is ابنة / بنت."
+            },
+            {
+              "text": "ابن أخي",
+              "rule": "A niece is a girl: ابنة أخي",
+              "note": "ابن is a nephew; a niece is ابنة / بنت."
+            }
+          ]
+        },
+        {
+          "en": "She has long black hair",
+          "accept": [
+            "لها شعر أسود طويل",
+            "لها شعر طويل أسود",
+            "عندها شعر أسود طويل",
+            "عندها شعر طويل أسود",
+            "لديها شعر أسود طويل",
+            "لديها شعر طويل أسود",
+            "شعرها أسود وطويل",
+            "شعرها طويل وأسود",
+            "شعرها أسود طويل"
+          ],
+          "mistakes": [
+            {
+              "text": "شعر سوداء",
+              "rule": "شعر is masculine: أسود",
+              "note": "The adjective agrees with شعر: شعرٌ أسودُ."
+            },
+            {
+              "text": "شعر طويلة",
+              "rule": "شعر is masculine: طويل",
+              "note": "The adjective agrees with شعر: شعرٌ طويلٌ."
+            },
+            {
+              "text": "شعرها سوداء",
+              "rule": "شعر is masculine: أسود",
+              "note": "شعرُها أسودُ."
+            },
+            {
+              "text": "لها الشعر",
+              "rule": "Indefinite here: لها شعر",
+              "note": "Possession with لها takes an indefinite noun: لها شعرٌ."
+            },
+            {
+              "text": "شعور",
+              "rule": "Hair is شعر; شعور means a feeling",
+              "note": "شَعْر = hair; شُعور = feeling."
+            }
+          ]
+        },
+        {
+          "en": "and she looks exactly like her grandmother when she was young",
+          "accept": [
+            "وهي تشبه جدتها تماما عندما كانت شابة",
+            "وهي تشبه جدتها تماما حين كانت شابة",
+            "وهي تشبه جدتها تماما في شبابها",
+            "وهي تشبه جدتها تماما عندما كانت صغيرة",
+            "وهي تشبه جدتها تماما أيام شبابها",
+            "وتشبه جدتها تماما عندما كانت شابة",
+            "وتشبه جدتها تماما حين كانت شابة",
+            "وتشبه جدتها تماما في شبابها",
+            "وتشبه جدتها تماما عندما كانت صغيرة",
+            "وتشبه جدتها تماما أيام شبابها",
+            "وهي تشبه تماما جدتها عندما كانت شابة",
+            "وهي تشبه تماما جدتها حين كانت شابة",
+            "وهي تشبه تماما جدتها في شبابها",
+            "وهي تشبه تماما جدتها عندما كانت صغيرة",
+            "وهي تشبه تماما جدتها أيام شبابها",
+            "وتشبه تماما جدتها عندما كانت شابة",
+            "وتشبه تماما جدتها حين كانت شابة",
+            "وتشبه تماما جدتها في شبابها",
+            "وتشبه تماما جدتها عندما كانت صغيرة",
+            "وتشبه تماما جدتها أيام شبابها"
+          ],
+          "mistakes": [
+            {
+              "text": "يشبه جدتها",
+              "rule": "She looks like: تشبه",
+              "note": "The verb agrees with the girl: تُشبه."
+            },
+            {
+              "text": "تشبه مثل",
+              "rule": "أشبه takes a direct object, without مثل",
+              "note": "تُشبه جدّتَها, with no مثل."
+            },
+            {
+              "text": "تشبه جدها",
+              "rule": "Her grandmother: جدتها",
+              "note": "جدّها is her grandfather; her grandmother is جدّتها."
+            },
+            {
+              "text": "عندما كان",
+              "rule": "Her grandmother: عندما كانت",
+              "note": "The grandmother is feminine: كانت."
+            },
+            {
+              "text": "كانت شابا",
+              "rule": "Feminine: شابة",
+              "note": "She was young: كانت شابّةً."
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "ما أجملَ وجهَ ابنةِ أختي",
+        "لها شعرٌ أسودُ طويلٌ: شعر is masculine",
+        "تُشبه جدّتَها (no مثل)",
+        "عندما كانت شابّةً"
+      ]
+    }
+  ]
+}
