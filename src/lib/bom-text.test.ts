@@ -12,7 +12,11 @@ import { BOM_BOOKS } from './bom-books';
  * a repair meant for Arabic. Every one of those happened at least once while
  * the extractor was being written, and every one is checked here.
  */
-const DIR = 'public/bom';
+// The extractor's output, kept out of git (see .gitignore): the text is not
+// ours to publish, and the app reads it from private_texts. These checks run
+// wherever the extractor has been run, and skip where it hasn't.
+const DIR = 'scripts/bom/text';
+const HAVE_TEXT = existsSync(DIR);
 const TASHKEEL = /[ً-ْٰ]/;
 const ARABIC = /[؀-ۿ]/;
 
@@ -26,13 +30,13 @@ const chapters = BOM_BOOKS.flatMap((b) =>
   Array.from({ length: b.chapters }, (_, i) => ({ book: b.code, chapter: i + 1 })),
 );
 
-it('has a file for all 239 chapters', () => {
+it.skipIf(!HAVE_TEXT)('has a file for all 239 chapters', () => {
   const missing = chapters.filter((c) => !existsSync(`${DIR}/${c.book}/${c.chapter}.json`));
   expect(missing.map((c) => `${c.book} ${c.chapter}`)).toEqual([]);
 });
 
-describe('every chapter', () => {
-  const all = chapters.map((c) => ({
+describe.skipIf(!HAVE_TEXT)('every chapter', () => {
+  const all = (HAVE_TEXT ? chapters : []).map((c) => ({
     ...c,
     verses: JSON.parse(
       readFileSync(`${DIR}/${c.book}/${c.chapter}.json`, 'utf8'),

@@ -196,7 +196,7 @@ def extract(pdf_path: Path):
 
 def main() -> int:
     pdf = Path(sys.argv[1] if len(sys.argv) > 1 else "parallel-bofm-ara-eng.pdf")
-    out = Path(sys.argv[2] if len(sys.argv) > 2 else "public/bom")
+    out = Path(sys.argv[2] if len(sys.argv) > 2 else "scripts/bom/text")
     chapters = extract(pdf)
 
     out.mkdir(parents=True, exist_ok=True)
