@@ -1,13 +1,15 @@
 import { useState, useEffect } from 'react';
+import { supabase } from '@/integrations/supabase/client';
 import type { BibleVerse } from '@/lib/bible-types';
 
 /**
  * A chapter of whichever work is being read.
  *
- * Both works ship as static JSON under their own directory and are fetched the
- * same way, so the reader does not care which it is looking at. The split
- * exists because they live in different folders, not because they load
- * differently.
+ * The Bible ships as static JSON under public/bible: the Van Dyke Arabic and
+ * the KJV are both public domain. The Book of Mormon's Arabic is not, so it is
+ * not shipped at all — each chapter is a row in private_texts, which
+ * row-level security lets only the reader who loaded it see. The reader
+ * itself does not care which it is looking at.
  */
 export type Work = 'bible' | 'bom';
 
@@ -19,8 +21,19 @@ function cacheKey(work: Work, bookCode: string, chapter: number): string {
 }
 
 async function fetchChapter(work: Work, bookCode: string, chapter: number): Promise<BibleVerse[]> {
-  const dir = work === 'bible' ? 'bible' : 'bom';
-  const res = await fetch(`${import.meta.env.BASE_URL}${dir}/${bookCode}/${chapter}.json`);
+  if (work === 'bom') {
+    const { data, error } = await supabase
+      .from('private_texts')
+      .select('verses')
+      .eq('work', 'bom')
+      .eq('book_code', bookCode)
+      .eq('chapter', chapter)
+      .maybeSingle();
+    if (error) throw new Error(`Could not load ${bookCode} ${chapter}: ${error.message}`);
+    if (!data) throw new Error(`${bookCode} ${chapter} is not in your library. Sign in with the account that holds it.`);
+    return (data as unknown as { verses: BibleVerse[] }).verses;
+  }
+  const res = await fetch(`${import.meta.env.BASE_URL}bible/${bookCode}/${chapter}.json`);
   if (!res.ok) throw new Error(`Could not load ${bookCode} ${chapter} (${res.status})`);
   return (await res.json()) as BibleVerse[];
 }

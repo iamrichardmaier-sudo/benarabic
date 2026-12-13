@@ -340,3 +340,42 @@ widget, `runBrowsePodcasts()` for the list.
   widget's cache: something sensible offline beats an error.
 - A podcast with neither file uploaded yet still shows up in the list, tapping
   it says so rather than opening a broken player.
+
+---
+
+# Wazn — Book of Mormon reader (iOS)
+
+`wazn-bom.js` is an Arabic-first reader for the Book of Mormon. Tap it on the home screen and
+it opens on the verse you were last reading.
+
+## Setup
+
+1. **Scriptable** → **+** → paste `wazn-bom.js` → name it **Wazn Book of Mormon**.
+2. **Run it once.** It uses the same Keychain sign-in as Wazn Review, so if that is already set
+   up on the phone there is nothing to type. Otherwise it asks for the Wazn email and password
+   once.
+3. Add a Scriptable widget (small) → **Script**: *Wazn Book of Mormon*, **When Interacting**:
+   **Run Script**. The widget shows where you are and how much of the book you have read.
+
+The text is not in the script or this repository. It lives in your Wazn account
+(`private_texts`, readable only by you) and is kept on the phone after the first read.
+
+## Using it
+
+| Do this | To |
+|---|---|
+| **Swipe right** / **swipe left** | Next chapter / previous chapter, as in an Arabic book |
+| Tap the **title** at the top | Pick any book and chapter; read chapters are shaded |
+| Tap **EN** | English under every verse (tap again to hide) |
+| Tap a **verse number** | English for just that verse |
+| Tap a **word** | Meaning, root and what the root means, verb form and what the form does, part of speech, and other words from that root in your cards. It is read aloud. |
+| **☆ Save this word** | Keep it for your deck. The ★ in the top bar lists saved words. |
+| **Add all to the deck** | From the ★ list or the end of the chapter: saved words go into your **Book of Mormon** deck, waiting in Learn. Without a signal they wait and go through next time. |
+| **Aa** | Text size, typeface (Amiri, Naskh, Scheherazade), page colour (Auto, Light, Sepia, Dark), vowel marks (All, Endings only, None), verse-by-verse or paragraph layout, underlining words already in your cards, and **Download the whole book** for offline reading |
+
+For an untagged word, the panel opens with the verse's English, so you can match the word from
+context.
+
+Reaching the end of a chapter after reading it marks it read (+10 XP toward your streak).
+Your place, settings and read chapters are kept in iCloud Drive when it is on, so another
+device picks up where you left off.

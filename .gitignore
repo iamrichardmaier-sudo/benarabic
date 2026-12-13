@@ -43,3 +43,8 @@ __pycache__/
 /public/sitemap*.xml
 /public/seo-manifest.json
 /public/indexnow-pending.json
+
+# The Book of Mormon text: not ours to publish. The app reads it from the
+# private_texts table; the extractor writes its working copy here.
+scripts/bom/text/
+public/bom/
