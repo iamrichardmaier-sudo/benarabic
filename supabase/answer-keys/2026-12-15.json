@@ -1,0 +1,517 @@
+{
+  "day": "2026-12-15",
+  "format": "See supabase/answer-keys/README.md.",
+  "sentences": [
+    {
+      "position": 1,
+      "english": "After the old king died, his eldest son took over the rule, and the people of the eastern cities were the first to welcome him.",
+      "grammar_focus": "بَعْدَ أَنْ + past, تَوَلّى + a direct object with no preposition (تَوَلّى الحُكْمَ), a non-human plural with a feminine singular adjective (المُدُنِ الشَّرْقِيَّةِ), and كانَ + أَوَّلَ مَنْ + a singular verb for \"the first to\"",
+      "target_words": [
+        "تولّى",
+        "شرقيّ"
+      ],
+      "model_answer": "بَعْدَ أَنْ ماتَ المَلِكُ العَجوزُ، تَوَلّى ابْنُهُ الأَكْبَرُ الحُكْمَ، وَكانَ أَهْلُ المُدُنِ الشَّرْقِيَّةِ أَوَّلَ مَنْ رَحَّبَ بِهِ.",
+      "reference_translations": [
+        "بعد أن مات الملك العجوز تولى ابنه الأكبر الحكم وكان أهل المدن الشرقية أول من رحب به",
+        "بعد موت الملك العجوز تولى ابنه الأكبر الحكم وكان سكان المدن الشرقية أول من رحب به",
+        "بعد وفاة الملك المسن تولى ابنه البكر العرش وكان أهل المدن الشرقية أول من استقبله",
+        "بعد أن توفي الملك العجوز تسلم ابنه الأكبر الحكم وكان أهل المدن الشرقية أول المرحبين به"
+      ],
+      "chunks": [
+        {
+          "en": "After the old king died",
+          "accept": [
+            "بعد أن مات الملك العجوز",
+            "بعد أن مات الملك المسن",
+            "بعد أن مات الملك الكبير",
+            "بعد موت الملك العجوز",
+            "بعد موت الملك المسن",
+            "بعد موت الملك الكبير",
+            "بعد وفاة الملك العجوز",
+            "بعد وفاة الملك المسن",
+            "بعد وفاة الملك الكبير",
+            "بعد أن توفي الملك العجوز",
+            "بعد أن توفي الملك المسن",
+            "بعد أن توفي الملك الكبير"
+          ],
+          "mistakes": [
+            {
+              "text": "بعد أن يموت",
+              "rule": "This happened: بعد أن مات",
+              "note": "بعد أن + past for an event that has happened: بعد أن ماتَ."
+            },
+            {
+              "text": "بعد مات",
+              "rule": "Add أن: بعد أن مات",
+              "note": "Before a verb, بعد needs أن: بعد أن ماتَ (or بعد موتِ)."
+            },
+            {
+              "text": "الملك عجوز",
+              "rule": "The adjective takes ال: الملك العجوز",
+              "note": "A definite noun takes a definite adjective: الملكُ العجوزُ."
+            },
+            {
+              "text": "الملك القديم",
+              "rule": "An old person is عجوز or مسن",
+              "note": "قديم is for things; for a person: العجوز / المسنّ."
+            }
+          ]
+        },
+        {
+          "en": "his eldest son took over the rule",
+          "accept": [
+            "تولى ابنه الأكبر الحكم",
+            "تولى ابنه الأكبر العرش",
+            "تولى ابنه الأكبر السلطة",
+            "تولى ابنه البكر الحكم",
+            "تولى ابنه البكر العرش",
+            "تولى ابنه البكر السلطة",
+            "تسلم ابنه الأكبر الحكم",
+            "تسلم ابنه الأكبر العرش",
+            "تسلم ابنه الأكبر السلطة",
+            "تسلم ابنه البكر الحكم",
+            "تسلم ابنه البكر العرش",
+            "تسلم ابنه البكر السلطة"
+          ],
+          "mistakes": [
+            {
+              "text": "تولى ابنه الأكبر على",
+              "rule": "تولّى takes a direct object: تولى الحكم",
+              "note": "No preposition: تولّى ابنُه الأكبرُ الحكمَ."
+            },
+            {
+              "text": "ابنه الكبير",
+              "rule": "Eldest: ابنه الأكبر",
+              "note": "The elative for eldest: ابنُه الأكبرُ."
+            },
+            {
+              "text": "ابنه أكبر",
+              "rule": "The adjective takes ال: ابنه الأكبر",
+              "note": "ابنُه is definite, so: الأكبرُ."
+            },
+            {
+              "text": "الابن الأكبر",
+              "rule": "His son: ابنه الأكبر",
+              "note": "Add the pronoun: ابنُه الأكبرُ."
+            },
+            {
+              "text": "تولوا",
+              "rule": "One son: تولّى",
+              "note": "The subject is singular: تولّى."
+            }
+          ]
+        },
+        {
+          "en": "and the people of the eastern cities",
+          "accept": [
+            "وكان أهل المدن الشرقية",
+            "وكان سكان المدن الشرقية"
+          ],
+          "mistakes": [
+            {
+              "text": "المدن الشرقيين",
+              "rule": "A non-human plural takes a feminine singular adjective: المدن الشرقية",
+              "note": "Cities are not people: المدنِ الشرقيّةِ."
+            },
+            {
+              "text": "المدن الشرقيات",
+              "rule": "A non-human plural takes a feminine singular adjective: المدن الشرقية",
+              "note": "المدنِ الشرقيّةِ."
+            },
+            {
+              "text": "المدينة الشرقية",
+              "rule": "Cities, plural: المدن الشرقية",
+              "note": "Plural: المدنِ الشرقيّةِ."
+            },
+            {
+              "text": "وكانوا أهل",
+              "rule": "A verb before its subject stays singular: وكان أهل",
+              "note": "With the verb first, keep it singular: وكانَ أهلُ."
+            },
+            {
+              "text": "وكانوا سكان",
+              "rule": "A verb before its subject stays singular: وكان سكان",
+              "note": "With the verb first, keep it singular: وكانَ سكّانُ."
+            }
+          ]
+        },
+        {
+          "en": "were the first to welcome him",
+          "accept": [
+            "أول من رحب به",
+            "أول من رحبوا به",
+            "أول من استقبله",
+            "أوائل من رحب به",
+            "أول المرحبين به",
+            "أول من رحب بالملك الجديد"
+          ],
+          "mistakes": [
+            {
+              "text": "الأول من",
+              "rule": "The first to: أول من",
+              "note": "No ال: أوّلَ مَن رحّب به."
+            },
+            {
+              "text": "أول الذي",
+              "rule": "The first to: أول من",
+              "note": "Use مَن, not الذي: أوّلَ مَن."
+            },
+            {
+              "text": "رحب له",
+              "rule": "رحّب takes بـ",
+              "note": "Welcome someone: رحّب به."
+            },
+            {
+              "text": "رحب عليه",
+              "rule": "رحّب takes بـ",
+              "note": "Welcome someone: رحّب به."
+            },
+            {
+              "text": "أولين",
+              "rule": "The first: أول (or أوائل)",
+              "note": "أوّلَ مَن, with أوّل unchanged."
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "تولّى الحكمَ: no preposition",
+        "المدنِ الشرقيّةِ: non-human plural, feminine singular adjective",
+        "أوّلَ مَن رحّب به"
+      ]
+    },
+    {
+      "position": 2,
+      "english": "I have started to feel bored at home, so let's go out and get to know our new neighbors, because we haven't met any of them yet.",
+      "grammar_focus": "بَدَأَ + a present verb with no أَنْ (بَدَأْتُ أَشْعُرُ), شَعَرَ بِـ, the \"let's\" command فَلْنَ… + jussive (فَلْنَخْرُجْ وَلْنَتَعَرَّفْ عَلى), a human plural adjective (جيرانِنا الجُدُدِ), and لَمْ + the jussive of a defective verb, which drops its ي (لَمْ نَلْتَقِ)",
+      "target_words": [
+        "الملل",
+        "تعارف"
+      ],
+      "model_answer": "بَدَأْتُ أَشْعُرُ بِالمَلَلِ في البَيْتِ، فَلْنَخْرُجْ وَلْنَتَعَرَّفْ عَلى جيرانِنا الجُدُدِ، لِأَنَّنا لَمْ نَلْتَقِ بِأَيٍّ مِنْهُمْ بَعْدُ.",
+      "reference_translations": [
+        "بدأت أشعر بالملل في البيت فلنخرج ولنتعرف على جيراننا الجدد لأننا لم نلتق بأي منهم بعد",
+        "صرت أشعر بالملل في المنزل فهيا نخرج ونتعرف على جيراننا الجدد لأننا لم نقابل أيا منهم بعد",
+        "بدأت أشعر بالملل في البيت فلنخرج لنتعرف إلى جيراننا الجدد لأننا لم نلتق بأحد منهم بعد",
+        "بدأت أحس بالملل في البيت فدعنا نخرج ونتعرف على جيراننا الجدد لأننا لم نتعرف على أي منهم بعد"
+      ],
+      "chunks": [
+        {
+          "en": "I have started to feel bored at home",
+          "accept": [
+            "بدأت أشعر بالملل في البيت",
+            "بدأت أشعر بالملل في المنزل",
+            "بدأت أشعر بالضجر في البيت",
+            "بدأت أشعر بالضجر في المنزل",
+            "بدأت أحس بالملل في البيت",
+            "بدأت أحس بالملل في المنزل",
+            "بدأت أحس بالضجر في البيت",
+            "بدأت أحس بالضجر في المنزل",
+            "صرت أشعر بالملل في البيت",
+            "صرت أشعر بالملل في المنزل",
+            "صرت أشعر بالضجر في البيت",
+            "صرت أشعر بالضجر في المنزل",
+            "صرت أحس بالملل في البيت",
+            "صرت أحس بالملل في المنزل",
+            "صرت أحس بالضجر في البيت",
+            "صرت أحس بالضجر في المنزل"
+          ],
+          "mistakes": [
+            {
+              "text": "أشعر الملل",
+              "rule": "شعر takes بـ: أشعر بالملل",
+              "note": "Feel something: أشعر بالملل."
+            },
+            {
+              "text": "أشعر في الملل",
+              "rule": "شعر takes بـ: أشعر بالملل",
+              "note": "Feel something: أشعر بالملل."
+            },
+            {
+              "text": "بدأت أن أشعر",
+              "rule": "No أن after بدأ: بدأت أشعر",
+              "note": "بدأ is followed directly by the present: بدأتُ أشعرُ."
+            },
+            {
+              "text": "بدأت شعرت",
+              "rule": "After بدأ use the present: بدأت أشعر",
+              "note": "بدأتُ أشعرُ."
+            },
+            {
+              "text": "بملل",
+              "rule": "The boredom: بالملل",
+              "note": "أشعر بالمللِ."
+            }
+          ]
+        },
+        {
+          "en": "so let's go out and get to know our new neighbors",
+          "accept": [
+            "فلنخرج ولنتعرف على جيراننا الجدد",
+            "فلنخرج ولنتعرف إلى جيراننا الجدد",
+            "فلنخرج لنتعرف على جيراننا الجدد",
+            "فلنخرج لنتعرف إلى جيراننا الجدد",
+            "فلنخرج ونتعرف على جيراننا الجدد",
+            "فلنخرج ونتعرف إلى جيراننا الجدد",
+            "فهيا نخرج ونتعرف على جيراننا الجدد",
+            "فهيا نخرج ونتعرف إلى جيراننا الجدد",
+            "فهيا بنا نخرج ونتعرف على جيراننا الجدد",
+            "فهيا بنا نخرج ونتعرف إلى جيراننا الجدد",
+            "فدعنا نخرج ونتعرف على جيراننا الجدد",
+            "فدعنا نخرج ونتعرف إلى جيراننا الجدد",
+            "هيا نخرج ونتعرف على جيراننا الجدد",
+            "هيا نخرج ونتعرف إلى جيراننا الجدد",
+            "لنخرج ونتعرف على جيراننا الجدد",
+            "لنخرج ونتعرف إلى جيراننا الجدد"
+          ],
+          "mistakes": [
+            {
+              "text": "ولنتعرف جيراننا",
+              "rule": "تعرّف takes على or إلى",
+              "note": "Get to know someone: تعرّف على جيرانِنا."
+            },
+            {
+              "text": "ونتعرف جيراننا",
+              "rule": "تعرّف takes على or إلى",
+              "note": "Get to know someone: تعرّف على جيرانِنا."
+            },
+            {
+              "text": "جيراننا الجديدة",
+              "rule": "Neighbors are people: جيراننا الجدد",
+              "note": "A human plural takes a plural adjective: جيرانِنا الجُدُدِ."
+            },
+            {
+              "text": "جيراننا الجديد",
+              "rule": "Plural: جيراننا الجدد",
+              "note": "جيرانِنا الجُدُدِ."
+            },
+            {
+              "text": "جيران الجدد",
+              "rule": "Our neighbors: جيراننا الجدد",
+              "note": "Add the pronoun: جيرانِنا الجُدُدِ."
+            },
+            {
+              "text": "فلنخرجوا",
+              "rule": "We: فلنخرج",
+              "note": "For \"let's\": فَلْنَخْرُجْ."
+            }
+          ]
+        },
+        {
+          "en": "because we haven't met any of them yet",
+          "accept": [
+            "لأننا لم نلتق بأي منهم بعد",
+            "لأننا لم نلتق بأي منهم حتى الآن",
+            "لأننا لم نلتق بأحد منهم بعد",
+            "لأننا لم نلتق بأحد منهم حتى الآن",
+            "لأننا لم نقابل أيا منهم بعد",
+            "لأننا لم نقابل أيا منهم حتى الآن",
+            "لأننا لم نقابل أحدا منهم بعد",
+            "لأننا لم نقابل أحدا منهم حتى الآن",
+            "لأننا لم نتعرف على أي منهم بعد",
+            "لأننا لم نتعرف على أي منهم حتى الآن",
+            "لأننا لم نلتق أيا منهم بعد",
+            "لأننا لم نلتق أيا منهم حتى الآن"
+          ],
+          "mistakes": [
+            {
+              "text": "لم نلتقي",
+              "rule": "After لم the ي drops: لم نلتق",
+              "note": "لم takes the jussive, and a final ي falls: لم نلتقِ."
+            },
+            {
+              "text": "لن نلتقي",
+              "rule": "For the past: لم نلتق",
+              "note": "لن is future; لم + jussive is past: لم نلتقِ."
+            },
+            {
+              "text": "لم التقينا",
+              "rule": "After لم use the present form: لم نلتق",
+              "note": "لم + jussive: لم نلتقِ."
+            },
+            {
+              "text": "لأن لم",
+              "rule": "Add the pronoun: لأننا لم",
+              "note": "لأنّ needs a noun or pronoun: لأنّنا لم."
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "بدأتُ أشعرُ بالمللِ: no أن, and بـ",
+        "فلنخرجْ ولنتعرّفْ على جيرانِنا الجُدُدِ",
+        "لم نلتقِ: the ي drops"
+      ]
+    },
+    {
+      "position": 3,
+      "english": "My grandmother keeps her late husband's letters in a box under her bed, as if they were holy, and she doesn't let the rest of the family touch them.",
+      "grammar_focus": "اِحْتَفَظَ بِـ, a non-human plural referred to with a feminine singular pronoun and adjective (رَسائِلِ … كَأَنَّها مُقَدَّسَةٌ), كَأَنَّ + pronoun + a nominative predicate, and سَمَحَ لِـ … بِأَنْ + a plural subjunctive that drops its ن (يَلْمِسوها)",
+      "target_words": [
+        "مقدّس",
+        "بقيّة"
+      ],
+      "model_answer": "تَحْتَفِظُ جَدَّتي بِرَسائِلِ زَوْجِها الرّاحِلِ في صُنْدوقٍ تَحْتَ سَريرِها كَأَنَّها مُقَدَّسَةٌ، وَلا تَسْمَحُ لِبَقِيَّةِ العائِلَةِ بِأَنْ يَلْمِسوها.",
+      "reference_translations": [
+        "تحتفظ جدتي برسائل زوجها الراحل في صندوق تحت سريرها كأنها مقدسة ولا تسمح لبقية العائلة بأن يلمسوها",
+        "تحتفظ جدتي برسائل زوجها المرحوم في صندوق تحت سريرها وكأنها شيء مقدس ولا تسمح لبقية العائلة بلمسها",
+        "تحفظ جدتي رسائل زوجها الراحل في علبة تحت سريرها كما لو كانت مقدسة ولا تسمح لباقي العائلة أن يلمسوها",
+        "تحتفظ جدتي برسائل زوجها المتوفى في صندوق تحت سريرها كأنها مقدسة ولا تسمح لبقية الأسرة بأن تلمسها"
+      ],
+      "chunks": [
+        {
+          "en": "My grandmother keeps her late husband's letters",
+          "accept": [
+            "تحتفظ جدتي برسائل زوجها الراحل",
+            "تحتفظ جدتي برسائل زوجها المرحوم",
+            "تحتفظ جدتي برسائل زوجها المتوفى",
+            "تحفظ جدتي رسائل زوجها الراحل",
+            "تحفظ جدتي رسائل زوجها المرحوم",
+            "تحفظ جدتي رسائل زوجها المتوفى"
+          ],
+          "mistakes": [
+            {
+              "text": "تحتفظ جدتي رسائل",
+              "rule": "احتفظ takes بـ: تحتفظ جدتي برسائل",
+              "note": "Keep something: احتفظ بـ."
+            },
+            {
+              "text": "يحتفظ جدتي",
+              "rule": "Grandmother is feminine: تحتفظ",
+              "note": "تحتفظ جدّتي."
+            },
+            {
+              "text": "بالرسائل زوجها",
+              "rule": "No ال on the first noun of an idafa: برسائل زوجها",
+              "note": "برسائلِ زوجِها."
+            },
+            {
+              "text": "زوجها الراحلة",
+              "rule": "زوج is masculine: الراحل",
+              "note": "Her husband: زوجِها الراحلِ."
+            }
+          ]
+        },
+        {
+          "en": "in a box under her bed",
+          "accept": [
+            "في صندوق تحت سريرها",
+            "في علبة تحت سريرها"
+          ],
+          "mistakes": [
+            {
+              "text": "تحت سريره",
+              "rule": "Her bed: سريرها",
+              "note": "The grandmother's bed: سريرِها."
+            },
+            {
+              "text": "تحت السرير لها",
+              "rule": "Her bed: سريرها",
+              "note": "Attach the pronoun: سريرِها."
+            },
+            {
+              "text": "صندوق التي",
+              "rule": "No relative pronoun needed: في صندوق تحت سريرها",
+              "note": "في صندوقٍ تحتَ سريرِها."
+            }
+          ]
+        },
+        {
+          "en": "as if they were holy",
+          "accept": [
+            "كأنها مقدسة",
+            "وكأنها مقدسة",
+            "كأنها شيء مقدس",
+            "وكأنها شيء مقدس",
+            "كما لو كانت مقدسة",
+            "كما لو أنها مقدسة"
+          ],
+          "mistakes": [
+            {
+              "text": "كأنهم مقدسون",
+              "rule": "Letters are not people: كأنها مقدسة",
+              "note": "A non-human plural takes a feminine singular pronoun and adjective: كأنّها مقدّسةٌ."
+            },
+            {
+              "text": "كأنها مقدسات",
+              "rule": "Feminine singular for a non-human plural: مقدسة",
+              "note": "كأنّها مقدّسةٌ."
+            },
+            {
+              "text": "كأنها مقدس",
+              "rule": "Feminine, to match ها: مقدسة",
+              "note": "كأنّها مقدّسةٌ."
+            },
+            {
+              "text": "كأن مقدسة",
+              "rule": "كأنّ needs a noun or pronoun: كأنها مقدسة",
+              "note": "كأنّها مقدّسةٌ."
+            },
+            {
+              "text": "كما لو كانوا",
+              "rule": "For letters: كما لو كانت",
+              "note": "A non-human plural is feminine singular: كما لو كانت."
+            }
+          ]
+        },
+        {
+          "en": "and she doesn't let the rest of the family touch them",
+          "accept": [
+            "ولا تسمح لبقية العائلة بأن يلمسوها",
+            "ولا تسمح لبقية العائلة أن يلمسوها",
+            "ولا تسمح لبقية العائلة بلمسها",
+            "ولا تسمح لبقية العائلة بأن تلمسها",
+            "ولا تسمح لبقية العائلة أن تلمسها",
+            "ولا تسمح لبقية الأسرة بأن يلمسوها",
+            "ولا تسمح لبقية الأسرة أن يلمسوها",
+            "ولا تسمح لبقية الأسرة بلمسها",
+            "ولا تسمح لبقية الأسرة بأن تلمسها",
+            "ولا تسمح لبقية الأسرة أن تلمسها",
+            "ولا تسمح لباقي العائلة بأن يلمسوها",
+            "ولا تسمح لباقي العائلة أن يلمسوها",
+            "ولا تسمح لباقي العائلة بلمسها",
+            "ولا تسمح لباقي العائلة بأن تلمسها",
+            "ولا تسمح لباقي العائلة أن تلمسها",
+            "ولا تسمح لباقي الأسرة بأن يلمسوها",
+            "ولا تسمح لباقي الأسرة أن يلمسوها",
+            "ولا تسمح لباقي الأسرة بلمسها",
+            "ولا تسمح لباقي الأسرة بأن تلمسها",
+            "ولا تسمح لباقي الأسرة أن تلمسها"
+          ],
+          "mistakes": [
+            {
+              "text": "يلمسونها",
+              "rule": "After أن the plural drops its ن: يلمسوها",
+              "note": "أن takes the subjunctive: بأن يلمسوها."
+            },
+            {
+              "text": "يلمسوهم",
+              "rule": "Letters: يلمسوها",
+              "note": "A non-human plural takes ها: يلمسوها."
+            },
+            {
+              "text": "ولا تسمح بقية",
+              "rule": "سمح takes لـ: لبقية العائلة",
+              "note": "Let someone: سمح لـ."
+            },
+            {
+              "text": "ولا يسمح",
+              "rule": "She: ولا تسمح",
+              "note": "The grandmother: لا تسمحُ."
+            },
+            {
+              "text": "لن تسمح",
+              "rule": "A habit, not the future: لا تسمح",
+              "note": "Present: لا تسمحُ."
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "تحتفظ بـ رسائلِ زوجِها",
+        "كأنّها مقدّسةٌ: a non-human plural is feminine singular",
+        "تسمح لـ … بأن يلمسوها: the ن drops"
+      ]
+    }
+  ]
+}
