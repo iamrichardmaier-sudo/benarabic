@@ -11,6 +11,11 @@ import NotFound from "./pages/NotFound";
 import Landing from "./pages/Landing";
 import { hasStoredSession } from "@/lib/landing";
 import { isAppPath } from "@/lib/app-routes";
+import { lazy, Suspense } from "react";
+
+// The TV pages load on their own, so the phone app does not carry them.
+const TvApp = lazy(() => import("./pages/tv/TvApp"));
+const TvLink = lazy(() => import("./pages/tv/TvLink"));
 
 const queryClient = new QueryClient();
 
@@ -63,6 +68,15 @@ const AuthRoute = ({ children }: { children: React.ReactNode }) => {
   return <>{children}</>;
 };
 
+/** A page that needs an account: signed out, it sends you to sign in and back. */
+const SignedIn = ({ children }: { children: React.ReactNode }) => {
+  const { user, loading } = useAuth();
+  const location = useLocation();
+  if (loading) return <div className="min-h-screen bg-background flex items-center justify-center text-muted-foreground">Loading...</div>;
+  if (!user) return <Navigate to={`/auth?next=${encodeURIComponent(location.pathname + location.search)}`} replace />;
+  return <>{children}</>;
+};
+
 const App = () => (
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
@@ -72,6 +86,8 @@ const App = () => (
         <Routes>
           <Route path="/auth" element={<AuthRoute><Auth /></AuthRoute>} />
           <Route path="/.lovable/oauth/consent" element={<OAuthConsent />} />
+          <Route path="/tv" element={<Suspense fallback={null}><TvApp /></Suspense>} />
+          <Route path="/tv/link" element={<SignedIn><Suspense fallback={null}><TvLink /></Suspense></SignedIn>} />
           <Route path="*" element={<AppShell />} />
         </Routes>
       </BrowserRouter>

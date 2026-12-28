@@ -4,3 +4,6 @@ verify_jwt = false
 
 [functions.assign-scenes]
 verify_jwt = false
+
+[functions.tv-pair]
+verify_jwt = false

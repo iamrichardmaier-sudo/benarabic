@@ -126,6 +126,8 @@ export default defineConfig(({ mode }) => ({
           // this, an installed app would answer them with its own shell and
           // show "page not found" instead of the dictionary entry.
           /^\/(word|words|root|roots|form|forms|guide|dict)(\/|$)/,
+          // The Google TV app download: a file, not a page.
+          /^\/(tvapp|downloads)(\/|$)/,
         ],
       },
     }),

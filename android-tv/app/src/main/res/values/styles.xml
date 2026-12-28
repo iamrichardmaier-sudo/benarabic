@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="WaznTheme" parent="android:Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@color/cream</item>
+        <item name="android:colorAccent">@color/brand</item>
+    </style>
+    <color name="cream">#FDF8F2</color>
+    <color name="brand">#C2622A</color>
+</resources>

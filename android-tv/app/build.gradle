@@ -1,0 +1,47 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.waznarabic.tv'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.waznarabic.tv'
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    // The release key is kept off GitHub (the repository is public). Point
+    // these at it to build a release; see android-tv/README.md.
+    signingConfigs {
+        release {
+            if (System.getenv('WAZN_TV_KEYSTORE')) {
+                storeFile file(System.getenv('WAZN_TV_KEYSTORE'))
+                storePassword System.getenv('WAZN_TV_KEYSTORE_PASSWORD')
+                keyAlias 'wazn-tv'
+                keyPassword System.getenv('WAZN_TV_KEYSTORE_PASSWORD')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (System.getenv('WAZN_TV_KEYSTORE')) signingConfig signingConfigs.release
+        }
+    }
+
+    // Release lint needs a large download for a one-screen app; it is skipped.
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
